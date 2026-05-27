@@ -121,7 +121,7 @@ const NAV_ITEMS: NavItem[] = [
     ],
   },
   { label: "Customers", href: "/customers" },
-  { label: "Career Us", href: "/career" },
+  { label: "Career", href: "/career" },
   { label: "Contact Us", href: "/contact-us" },
 ];
 
@@ -244,8 +244,8 @@ export default function VardaanHeader() {
         className="w-full hidden md:block"
         style={{ backgroundColor: "#1a3a6b" }}
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <ul className="flex items-center gap-0">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-center">
+          <ul className="flex items-center gap-8 text-lg font-semibold">
             {NAV_ITEMS.map((item) => (
               <li
                 key={item.label}

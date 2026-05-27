@@ -13,7 +13,7 @@ const SLIDE_IMAGES = [
   "/resources/home_slide/4.jpg",
   "/resources/home_slide/5.jpg",
   "/resources/home_slide/6.jpg",
-  "/resources/home_slide/7.jpg",
+  // "/resources/home_slide/7.jpg",
 ];
 
 // Curate marquee images (handling specific filenames like "2 (1).png" and "17 (2).png")
