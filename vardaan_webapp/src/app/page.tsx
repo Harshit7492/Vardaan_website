@@ -109,7 +109,7 @@ export default function Home() {
       </section>
 
       {/* ─── ABOUT & SCROLLING TEXT SECTION ───────────────────────────────────── */}
-     <section className="max-w-6xl mx-auto w-full px-3 sm:px-4 lg:px-6 mt-6 sm:mt-8 lg:mt-10">
+     <section className="max-w-[75rem] mx-auto w-full px-3 sm:px-4 lg:px-6 mt-6 sm:mt-8 lg:mt-10">
   <div className="bg-[#00b0b9] rounded-xl sm:rounded-2xl shadow-lg overflow-hidden text-white">
     
     <div className="grid grid-cols-1 lg:grid-cols-12 items-center gap-4 sm:gap-6 lg:gap-8 p-4 sm:p-6 lg:p-8">
