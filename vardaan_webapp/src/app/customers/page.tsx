@@ -1,11 +1,12 @@
 "use client";
 
+import Link from "next/link";
 import React, { useEffect, useState, useRef } from "react";
 
 const CUSTOMERS = [
   {
     name: "Rail Coach Factory (RCF)",
-    image: "/resources/Customers/Rail_coach_factory.jpg",
+    image: "/resources/Customers/Rail_coach_factory.png",
     location: "Kapurthala, Punjab",
     desc: "A premier coach manufacturing unit of Indian Railways, relying on Vardaan systems for advanced passenger solutions.",
     founded: "1986",
@@ -13,7 +14,7 @@ const CUSTOMERS = [
   },
   {
     name: "Integral Coach Factory (ICF)",
-    image: "/resources/Customers/Integral_cach _factory.png",
+    image: "/resources/Customers/Integral_cach__factory.png",
     location: "Chennai, Tamil Nadu",
     desc: "The birthplace of Vande Bharat Express. ICF implements our on-board passenger information systems in their high-speed trainsets.",
     founded: "1955",
@@ -29,7 +30,7 @@ const CUSTOMERS = [
   },
   {
     name: "Modern Coach Factory (MCF)",
-    image: "/resources/Customers/Modern_Coach _factory.jpg",
+    image: "/resources/Customers/Modern_Coach__factory.png",
     location: "Raebareli, Uttar Pradesh",
     desc: "State-of-the-art manufacturing facility incorporating Vardaan's robust integrated systems into modern rolling stock.",
     founded: "2008",
@@ -38,12 +39,12 @@ const CUSTOMERS = [
 ];
 
 // Stats data
-const STATS = [
-  { value: "25+", label: "Years of Excellence" },
-  { value: "5000+", label: "Trains Equipped" },
-  { value: "100%", label: "Pan-India Coverage" },
-  { value: "50+", label: " satisfied Partners" },
-];
+// const STATS = [
+//   { value: "25+", label: "Years of Excellence" },
+//   { value: "5000+", label: "Trains Equipped" },
+//   { value: "100%", label: "Pan-India Coverage" },
+//   { value: "50+", label: " satisfied Partners" },
+// ];
 
 export default function CustomersPage() {
   const [isVisible, setIsVisible] = useState(false);
@@ -119,7 +120,7 @@ export default function CustomersPage() {
       </section>
 
       {/* Stats Section */}
-      <section ref={statsRef} className="bg-gradient-to-r from-[#0da89e] to-[#212261] py-16">
+      {/* <section ref={statsRef} className="bg-gradient-to-r from-[#0da89e] to-[#212261] py-16">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
             {STATS.map((stat, index) => (
@@ -130,7 +131,7 @@ export default function CustomersPage() {
             ))}
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Customers Grid Section */}
       <section className="py-20 bg-gray-50">
@@ -235,16 +236,7 @@ export default function CustomersPage() {
               <div className="absolute -inset-4 bg-gradient-to-r from-[#0da89e]/20 to-[#212261]/20 rounded-2xl blur-xl"></div>
               <div className="relative bg-gray-100 rounded-2xl overflow-hidden">
                 <div className="aspect-video bg-gradient-to-br from-[#212261] to-[#0da89e] flex items-center justify-center">
-                  <video
-                    src="/video/railway.mp4"
-                    autoPlay
-                    loop
-                    muted
-                    className="w-full h-full object-cover"
-                    onError={(e) => {
-                      e.currentTarget.src = "https://www.w3schools.com/html/mov_bbb.mp4";
-                    }}
-                  />
+                  <img src="/resources/Customers/customer.jpg" alt="Technology Impact" className="w-full h-full object-cover opacity-90" />
                 </div>
               
               </div>
@@ -263,9 +255,11 @@ export default function CustomersPage() {
             Join India's leading railway manufacturers in choosing Vardaan for reliable, 
             innovative, and future-ready solutions.
           </p>
+          <Link href="/contact-us" className="inline-block">
           <button className="bg-[#0da89e] text-white px-8 py-3 rounded-full font-semibold hover:bg-[#0b8a82] transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1">
             Partner With Us
           </button>
+          </Link>
         </div>
       </section>
     </div>
