@@ -295,25 +295,27 @@ export default function ContactUsPage() {
                     <label className="block text-sm font-medium text-gray-700 mb-1">
                       Phone Number <span className="text-red-500">*</span>
                     </label>
-                    <input
-                      type="tel"
-                      placeholder="Your Phone Number"
-                      value={formState.phone}
-                      {...register("phone", {
-                        required: "Phone number is required",
-                        pattern: {
-                          value: /^[0-9]{10}$/,
-                          message: "Enter valid 10 digit number",
-                        },
-                      })}
-                      onChange={(e) =>
-                        setFormState({
-                          ...formState,
-                          phone: e.target.value,
-                        })
-                      }
-                      className="w-full text-sm px-4 py-3 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#0da89e] focus:border-transparent bg-white text-black transition-all"
-                    />
+                   <input
+  type="tel"
+  placeholder="Your Phone Number"
+  maxLength={10}
+  {...register("phone", {
+    required: "Phone number is required",
+    minLength: {
+      value: 10,
+      message: "Must be 10 digits",
+    },
+    maxLength: {
+      value: 10,
+      message: "Must be 10 digits",
+    },
+    pattern: {
+      value: /^[0-9]{10}$/,
+      message: "Enter a valid 10-digit number",
+    },
+  })}
+  className="w-full text-sm px-4 py-3 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#0da89e] focus:border-transparent bg-white text-black transition-all"
+/>
                     {errors.phone && (
                       <p className="text-red-500 text-xs mt-1">{errors.phone.message}</p>
                     )}

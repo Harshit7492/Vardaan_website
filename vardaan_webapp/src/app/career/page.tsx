@@ -318,7 +318,7 @@ export default function CareerPage() {
                       <span className="absolute left-3 top-1/2 -translate-y-1/2 text-sm text-gray-400 font-semibold">+91</span>
                       <input
                         type="tel"
-                        placeholder="9876543210"
+                        placeholder="Please enter a valid 10-digit Indian mobile number"
                         maxLength={10}
                         {...register("phone", {
                           required: "Phone number is required",

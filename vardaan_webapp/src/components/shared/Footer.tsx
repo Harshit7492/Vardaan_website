@@ -171,12 +171,13 @@ export default function VardaanFooter() {
 
           <ContactRow icon={<GlobeIcon />} label="Website">
             <a
-              href="https://www.vardaanindustries.com"
+              // href="https://www.vardaanindustries.in"
+              href="#"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-[#1a3a6b]"
             >
-              www.vardaanindustries.com
+              www.vardaanindustries.in
             </a>
           </ContactRow>
         </div>
@@ -188,10 +189,10 @@ export default function VardaanFooter() {
   className="w-full py-4 px-4 sm:px-6 border-t border-white/10"
   style={{ backgroundColor: "#1a3a6b" }}
 >
-  <div className="flex flex-col md:flex-row items-center justify-between gap-4">
+  <div className="flex flex-col md:flex-row items-center justify-center gap-4">
     
     {/* Footer Links */}
-    <div className="flex flex-wrap justify-center md:justify-start gap-x-6 gap-y-2 text-sm">
+    {/* <div className="flex flex-wrap justify-center md:justify-start gap-x-6 gap-y-2 text-sm">
       <a
         href="/privacy-policy"
         className="text-white/80 hover:text-white transition-colors"
@@ -206,19 +207,19 @@ export default function VardaanFooter() {
         Terms & Conditions
       </a>
 
-      {/* <a
+      <a
         href="/cookies"
         className="text-white/80 hover:text-white transition-colors"
       >
         Cookie Policy
-      </a> */}
+      </a>
 
-      {/* <a
+      <a
         href="/sitemap"
         className="text-white/80 hover:text-white transition-colors"
       >
         Sitemap
-      </a> */}
+      </a>
 
       <a
         href="/disclaimer"
@@ -226,7 +227,7 @@ export default function VardaanFooter() {
       >
         Disclaimer
       </a>
-    </div>
+    </div> */}
 
     {/* Copyright */}
     <p className="text-xs sm:text-sm text-center md:text-right text-white/80">
