@@ -38,13 +38,6 @@ const CUSTOMERS = [
   },
 ];
 
-// Stats data
-// const STATS = [
-//   { value: "25+", label: "Years of Excellence" },
-//   { value: "5000+", label: "Trains Equipped" },
-//   { value: "100%", label: "Pan-India Coverage" },
-//   { value: "50+", label: " satisfied Partners" },
-// ];
 
 export default function CustomersPage() {
   const [isVisible, setIsVisible] = useState(false);
@@ -75,30 +68,45 @@ export default function CustomersPage() {
     <div className="min-h-screen bg-white font-sans overflow-x-hidden">
       
       {/* Hero Section - Full Width */}
-      <section className="relative bg-gradient-to-br from-[#212261] via-[#212261] to-[#0da89e] text-white py-24 md:py-32">
-        <div className="absolute inset-0 bg-black/20"></div>
-        <div className="relative max-w-7xl mx-auto px-6 lg:px-8 text-center">
-          <div className={`transition-all duration-1000 transform ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}>
-            <span className="inline-block px-4 py-1 bg-white/10 backdrop-blur-sm rounded-full text-sm font-medium mb-6 tracking-wide">
-              Trusted by Industry Leaders
-            </span>
-            <h1 className="text-4xl md:text-6xl font-bold mb-6 tracking-tight">
-              Our Valued Customers
-            </h1>
-            <p className="text-lg md:text-xl text-white/80 max-w-3xl mx-auto leading-relaxed">
-              Partnering with India's premier railway manufacturing units to deliver 
-              cutting-edge technology for safer, smarter journeys
-            </p>
-          </div>
-        </div>
-        
-        {/* Wave SVG */}
-        <div className="absolute bottom-0 left-0 right-0">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120" fill="white" className="w-full">
-            <path d="M0,64L80,69.3C160,75,320,85,480,80C640,75,800,53,960,48C1120,43,1280,53,1360,58.7L1440,64L1440,120L1360,120C1280,120,1120,120,960,120C800,120,640,120,480,120C320,120,160,120,80,120L0,120Z"></path>
-          </svg>
-        </div>
-      </section>
+     <section className="relative bg-gradient-to-br from-[#212261] via-[#212261] to-[#0da89e] text-white py-16 sm:py-20 md:py-24 lg:py-32 overflow-hidden">
+  <div className="absolute inset-0 bg-black/20" />
+
+  <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <div
+      className={`transition-all duration-1000 transform ${
+        isVisible
+          ? "opacity-100 translate-y-0"
+          : "opacity-0 translate-y-10"
+      }`}
+    >
+      <span className="inline-block px-3 sm:px-4 py-1.5 bg-white/10 backdrop-blur-sm rounded-full text-xs sm:text-sm font-medium mb-5 sm:mb-6 tracking-wide">
+        Trusted by Industry Leaders
+      </span>
+
+      <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-4 sm:mb-6 tracking-tight leading-tight">
+        Our Valued Customers
+      </h1>
+
+      <p className="text-base sm:text-lg md:text-xl text-white/80 max-w-3xl mx-auto leading-relaxed px-2">
+        Partnering with India's premier railway manufacturing units to
+        deliver cutting-edge technology for safer, smarter journeys
+      </p>
+    </div>
+  </div>
+
+  {/* Wave SVG */}
+  <div className="absolute bottom-0 left-0 right-0 leading-none">
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 1440 120"
+      fill="white"
+      className="w-full h-auto"
+      preserveAspectRatio="none"
+    >
+      <path d="M0,64L80,69.3C160,75,320,85,480,80C640,75,800,53,960,48C1120,43,1280,53,1360,58.7L1440,64L1440,120L1360,120C1280,120,1120,120,960,120C800,120,640,120,480,120C320,120,160,120,80,120L0,120Z" />
+    </svg>
+  </div>
+</section>
 
       {/* Introduction Section */}
       <section className="py-20 bg-white">
@@ -117,25 +125,11 @@ export default function CustomersPage() {
             enhanced safety, and seamless travel experiences for millions of passengers daily.
           </p>
         </div>
-      </section>
-
-      {/* Stats Section */}
-      {/* <section ref={statsRef} className="bg-gradient-to-r from-[#0da89e] to-[#212261] py-16">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
-            {STATS.map((stat, index) => (
-              <div key={index} className="text-center text-white">
-                <div className="text-3xl md:text-4xl font-bold mb-2">{stat.value}</div>
-                <div className="text-sm md:text-base text-white/80">{stat.label}</div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section> */}
+      </section>      
 
       {/* Customers Grid Section */}
       <section className="py-20 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8">
+        <div className=" mx-auto px-6 lg:px-8">
           <div className="text-center mb-16">
             <span className="text-[#0da89e] font-semibold tracking-wide uppercase text-sm">
               Our Partners
@@ -152,7 +146,7 @@ export default function CustomersPage() {
             {CUSTOMERS.map((cust, index) => (
               <div
                 key={cust.name}
-                className="group bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500 hover:-translate-y-2"
+                className="group bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500 hover:-translate-y-2"
               >
                 <div className="relative h-56 overflow-hidden bg-gray-100">
                   <img
@@ -198,7 +192,7 @@ export default function CustomersPage() {
 
       {/* Technology Impact Section */}
       <section className="py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8">
+        <div className=" mx-auto px-6 lg:px-8">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
               <span className="text-[#0da89e] font-semibold tracking-wide uppercase text-sm">

@@ -1,123 +1,4 @@
-// "use client";
 
-// import React, { useEffect, useState } from "react";
-
-// export default function AboutUsPage() {
-//   const [animate, setAnimate] = useState(false);
-
-//   useEffect(() => {
-//     // Staggered entry animation on load
-//     setAnimate(true);
-//   }, []);
-
-//   return (
-//     <div className="min-h-screen bg-gradient-to-br from-[#0da89e] to-[#212261] py-16 px-4 sm:px-6 lg:px-8 flex items-center justify-center font-sans">
-//       <div
-//         className={`max-w-4xl w-full bg-white rounded-2xl shadow-2xl p-8 sm:p-12 transition-all duration-1000 transform ${
-//           animate ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
-//         }`}
-//       >
-//         {/* Title */}
-//         <div className="relative mb-8 pb-4 border-b border-gray-100">
-//           <h2 className="text-3xl sm:text-4xl font-extrabold text-[#212261] tracking-tight uppercase border-l-4 border-[#0da89e] pl-4">
-//             About Us
-//           </h2>
-//           <p className="text-xs text-gray-400 mt-1 pl-4">Vardaan Electronics Industries Pvt. Ltd.</p>
-//         </div>
-
-//         {/* Corporate Profile Image */}
-//         <div className="w-full h-[200px] sm:h-[350px] rounded-xl overflow-hidden mb-10 shadow-lg border border-gray-100 relative group">
-//           <img
-//             src="/resources/company.png"
-//             alt="Vardaan Production Unit"
-//             className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-//           />
-//           <div className="absolute inset-0 bg-gradient-to-t from-[#212261]/45 to-transparent" />
-//         </div>
-
-//         {/* Body Paragraphs */}
-//         <div className="space-y-6 text-gray-700 text-sm sm:text-base leading-relaxed text-justify">
-//           <p>
-//             <strong>Vardaan Electronics Industries Pvt. Ltd.</strong> is an <strong>ISO 9001:2015 certified</strong> company, established in 2021 for the manufacturing of advanced integrated systems, including <strong>IPIS</strong> (Integrated Passenger Information System), <strong>PA</strong> (Public Address), <strong>PIS</strong>, <strong>infotainment systems</strong>, and <strong>CCTV solutions</strong> specifically tailored for Rolling stock and railway infrastructure applications.
-//           </p>
-
-//           <p>
-//             We are dedicated to revolutionizing railway infrastructure through cutting-edge electronic solutions. As a trusted partner in the industry, we specialize in providing tailored, high-performance, and resilient electronic assemblies engineered to survive rigorous railway environments.
-//           </p>
-
-//           <p>
-//             Our core mission is to introduce high-tech components and equipment to the nation, facilitating critical value addition to India's domestic manufacturing ecosystem. Under the <strong>&ldquo;Make in India&rdquo;</strong> and <strong>&ldquo;Atmanirbhar Bharat&rdquo;</strong> initiatives, we have successfully developed sophisticated technology, reducing dependency on imports and saving valuable foreign exchange.
-//           </p>
-
-//           {/* Staggered Cards (Mission, Vision, Commitment) */}
-//           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-12">
-//             {/* Card 1: Mission */}
-//             <div className="bg-gray-50 rounded-xl p-6 border-t-4 border-[#0da89e] shadow-sm hover:shadow-md transition-shadow">
-//               <h3 className="text-lg font-bold text-[#212261] mb-2 flex items-center gap-2">
-//                 <span>🎯</span> Our Mission
-//               </h3>
-//               <p className="text-sm text-gray-600 leading-relaxed text-justify">
-//                 To deliver highly reliable, top-quality electronic solutions that bolster communication, passenger safety, and overall onboard experience across railway networks. We are committed to modernizing rolling stock through continuous technological innovation and exceptional client service.
-//               </p>
-//             </div>
-
-//             {/* Card 2: Vision */}
-//             <div className="bg-gray-50 rounded-xl p-6 border-t-4 border-[#212261] shadow-sm hover:shadow-md transition-shadow">
-//               <h3 className="text-lg font-bold text-[#0da89e] mb-2 flex items-center gap-2">
-//                 <span>👁️</span> Our Vision
-//               </h3>
-//               <p className="text-sm text-gray-600 leading-relaxed text-justify">
-//                 We envision becoming the leading provider of integrated electronics for railways globally. Through our pioneering R&amp;D efforts and focus on customer delight, we empower transit operators with robust architectures for smooth operations.
-//               </p>
-//             </div>
-//           </div>
-
-//           {/* Core Expertise */}
-//           <div className="mt-12">
-//             <h3 className="text-xl font-bold text-[#212261] mb-4 border-l-4 border-[#0da89e] pl-3">
-//               Our Core Expertise
-//             </h3>
-//             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-//               <div className="p-4 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors">
-//                 <span className="font-bold text-[#212261] block mb-1">📢 Public Address (PA) Systems</span>
-//                 <p className="text-xs text-gray-500">Crystal-clear real-time announcements, ensuring synchronized station-wide and coach broadcast capability.</p>
-//               </div>
-//               <div className="p-4 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors">
-//                 <span className="font-bold text-[#212261] block mb-1">ℹ️ Passenger Information Systems</span>
-//                 <p className="text-xs text-gray-500">Dynamic double and single-sided LED/TFT displays presenting accurate, high-visibility schedule data.</p>
-//               </div>
-//               <div className="p-4 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors">
-//                 <span className="font-bold text-[#212261] block mb-1">🖥️ Integrated Platform Displays</span>
-//                 <p className="text-xs text-gray-500">IPIS displays delivering real-time train timings, delays, and critical alerts at passenger platforms.</p>
-//               </div>
-//               <div className="p-4 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors">
-//                 <span className="font-bold text-[#212261] block mb-1">🛡️ CCTV Security Solutions</span>
-//                 <p className="text-xs text-gray-500">Robust high-definition surveillance with centralized NVR architectures suited for heavy-duty transit environments.</p>
-//               </div>
-//             </div>
-//           </div>
-
-//           {/* Quality & Focus */}
-//           <div className="border-t border-gray-100 pt-8 mt-10 grid grid-cols-1 sm:grid-cols-2 gap-8 text-sm text-gray-600">
-//             <div>
-//               <h4 className="font-extrabold text-[#212261] text-base mb-2">Commitment to Quality</h4>
-//               <p className="leading-relaxed text-justify">
-//                 Quality is the cornerstone of Vardaan Electronics. Every product undergoes rigorous environmental, thermal, and vibration screening to survive the demanding mechanical strains of railway operations.
-//               </p>
-//             </div>
-//             <div>
-//               <h4 className="font-extrabold text-[#212261] text-base mb-2">Unwavering Customer Focus</h4>
-//               <p className="leading-relaxed text-justify">
-//                 We believe in lasting partnerships. From initial design formulation and prototype approval to field installation and after-sales support, our engineering team ensures top-tier performance.
-//               </p>
-//             </div>
-//           </div>
-
-//         </div>
-//       </div>
-//     </div>
-//   );
-// }
 
 "use client";
 
@@ -144,29 +25,32 @@ export default function AboutUsPage() {
 
         <div className="absolute inset-0 bg-black/5" />
 
-        <div className={`relative z-10  mx-auto px-6 text-center transition-all duration-1000 ${visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
-          <div className="inline-block mb-6 px-6 py-2.5 bg-white/10 backdrop-blur-md border border-white/20 rounded-full text-sm tracking-widest text-white">
-            ISO 9001:2015 CERTIFIED • EST. 2021
-          </div>
+        <div className={`relative z-10 mx-auto px-4 sm:px-6 text-center transition-all duration-1000 ${visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
+  <div className="inline-flex flex-wrap items-center justify-center gap-2 mb-6 px-4 sm:px-6 py-2 sm:py-2.5 bg-white/10 backdrop-blur-md border border-white/20 rounded-full text-xs sm:text-sm tracking-widest text-white">
+    <span>ISO 9001:2015 CERTIFIED</span>
+    <span className="hidden xs:inline-block">•</span>
+    <span>EST. 2021</span>
+  </div>
 
-          <h1 className="text-6xl md:text-7xl font-bold text-white tracking-tighter mb-6">
-            Precision Engineered<br />
-            for Indian Railways
-          </h1>
+  <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white tracking-tight mb-4 sm:mb-6">
+    Precision Engineered
+    <br />
+    for Indian Railways
+  </h1>
 
-          <p className="text-xl md:text-2xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
-            Delivering reliable, indigenous railway electronics that power the future of mobility.
-          </p>
+  <p className="text-base sm:text-lg md:text-xl lg:text-2xl text-gray-300 max-w-3xl mx-auto leading-relaxed px-2">
+    Indigenous railway electronics engineered for safety, reliability, and operational excellence across India's rolling stock network.
+  </p>
 
-          <div className="mt-10 flex justify-center gap-4">
-            <a href="#mission" className="px-8 py-4 bg-[#00b0b9] hover:bg-[#0097a2] text-white rounded-full font-medium transition-all active:scale-95">
-              Our Mission
-            </a>
-            <a href="#expertise" className="px-8 py-4 border border-white/60 hover:border-white text-white rounded-full font-medium transition-all">
-              Explore Expertise
-            </a>
-          </div>
-        </div>
+  <div className="mt-8 sm:mt-10 flex flex-col sm:flex-row justify-center gap-3 sm:gap-4">
+    <a href="#mission" className="px-6 sm:px-8 py-3 sm:py-4 bg-[#00b0b9] hover:bg-[#0097a2] text-white rounded-full font-medium transition-all duration-300 hover:scale-105 active:scale-95 text-sm sm:text-base">
+      Our Mission
+    </a>
+    <a href="#expertise" className="px-6 sm:px-8 py-3 sm:py-4 border border-white/60 hover:border-white hover:bg-white/10 text-white rounded-full font-medium transition-all duration-300 text-sm sm:text-base">
+      Explore Expertise
+    </a>
+  </div>
+</div>
 
         <div className="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce">
           <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
@@ -176,96 +60,206 @@ export default function AboutUsPage() {
       </section>
 
       {/* Introduction */}
-      <section className="max-w-5xl mx-auto py-12 ">
-        <div className="max-w-3xl">
-          <p className="text-2xl leading-relaxed text-gray-700">
-            Vardaan Electronics Industries Pvt. Ltd. is a rapidly growing ISO 9001:2015 certified manufacturer 
-            of advanced electronic systems for Rolling Stock and Railway Infrastructure.
-          </p>
-        </div>
-      </section>
+    <section className="py-4 sm:py-6 md:py-8">
+  <div className=" mx-auto   relative">
+    
+    {/* Accent Line */}
+    <div className="w-16 sm:w-20 h-1 bg-blue-600 rounded-full mb-3 sm:mb-4"></div>
+
+    {/* Content Card */}
+    <div className="bg-gradient-to-r from-slate-50 to-blue-50 border border-blue-100 p-5 sm:p-6 md:p-8  hover:shadow-md transition-shadow duration-300">
+      
+      <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-3 sm:mb-4 leading-tight">
+        <span className="text-blue-700">Vardaan</span> Electronics Industries Pvt. Ltd.
+      </h2>
+
+      <p className="text-base sm:text-lg leading-7 sm:leading-8 text-gray-700">
+        A rapidly growing manufacturer of advanced electronic systems,
+        delivering innovative solutions for{" "}
+        <span className="font-semibold text-gray-900">
+          Rolling Stock
+        </span>{" "}
+        and{" "}
+        <span className="font-semibold text-gray-900">
+          Railway Infrastructure
+        </span>
+        , backed by industry-leading quality standards and engineering
+        excellence.
+      </p>
+
+    </div>
+  </div>
+</section>
 
       {/* Mission & Vision */}
-      <section id="mission" className=" ">
-        <div className="max-w-5xl mx-auto px-6 grid md:grid-cols-2 gap-12">
-          
-          <div className="bg-white p-10 rounded-3xl shadow-sm hover:shadow-xl transition-all duration-500 group">
-            <div className="h-1 w-16 bg-[#00b0b9] rounded mb-8 group-hover:w-24 transition-all" />
-            <h2 className="text-4xl font-semibold text-[#0f2a4e] mb-6">Our Mission</h2>
-            <p className="text-lg text-gray-600 leading-relaxed">
-              To design and manufacture world-class, reliable railway electronic systems that enhance passenger safety, 
-              operational efficiency, and comfort while supporting India's vision of <span className="font-medium text-[#00b0b9]">Atmanirbhar Bharat</span>.
-            </p>
-          </div>
+     <section id="mission" className="py-4 sm:py-6 md:py-8">
+  <div className=" mx-auto px-4 sm:px-4 lg:px-6">
+    <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-12">
 
-          <div className="bg-white p-10 rounded-3xl shadow-sm hover:shadow-xl transition-all duration-500 group">
-            <div className="h-1 w-16 bg-[#1a3a6b] rounded mb-8 group-hover:w-24 transition-all" />
-            <h2 className="text-4xl font-semibold text-[#0f2a4e] mb-6">Our Vision</h2>
-            <p className="text-lg text-gray-600 leading-relaxed">
-              To become the most trusted indigenous manufacturer of integrated railway electronics in India, 
-              setting global standards in quality, innovation, and reliability.
-            </p>
-          </div>
-        </div>
-      </section>
+      {/* Mission Card */}
+      <div className="bg-white p-6 sm:p-8 md:p-10 rounded-2xl sm:rounded-3xl shadow-sm hover:shadow-xl transition-all duration-500 group">
+        <div className="h-1 w-16 bg-[#00b0b9] rounded mb-6 sm:mb-8 group-hover:w-24 transition-all" />
+
+        <h2 className="text-2xl sm:text-3xl md:text-4xl font-semibold text-[#0f2a4e] mb-4 sm:mb-6">
+          Our Mission
+        </h2>
+
+        <p className="text-base sm:text-lg text-gray-600 leading-relaxed">
+          To design and manufacture world-class, reliable railway electronic
+          systems that enhance passenger safety, operational efficiency, and
+          comfort while supporting India's vision of{" "}
+          <span className="font-medium text-[#00b0b9]">
+            Atmanirbhar Bharat
+          </span>.
+        </p>
+      </div>
+
+      {/* Vision Card */}
+      <div className="bg-white p-6 sm:p-8 md:p-10 rounded-2xl sm:rounded-3xl shadow-sm hover:shadow-xl transition-all duration-500 group">
+        <div className="h-1 w-16 bg-[#1a3a6b] rounded mb-6 sm:mb-8 group-hover:w-24 transition-all" />
+
+        <h2 className="text-2xl sm:text-3xl md:text-4xl font-semibold text-[#0f2a4e] mb-4 sm:mb-6">
+          Our Vision
+        </h2>
+
+        <p className="text-base sm:text-lg text-gray-600 leading-relaxed">
+          To become the most trusted indigenous manufacturer of integrated
+          railway electronics in India, setting global standards in quality,
+          innovation, and reliability.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
 
       {/* Expertise Section */}
-      <section id="expertise" className="py-12 bg-white">
-        <div className="max-w-5xl mx-auto px-6">
-          <h2 className="text-4xl font-bold text-center text-[#0f2a4e] mb-16">Core Expertise</h2>
+    <section id="expertise" className="py-4 sm:py-6 md:py-8 bg-white">
+  <div className=" mx-auto px-4 sm:px-6 lg:px-8">
+    <h2 className="text-3xl sm:text-4xl font-bold text-center text-[#0f2a4e] mb-10 sm:mb-12 md:mb-16">
+      Core Expertise
+    </h2>
 
-          <div className="grid md:grid-cols-2 gap-8">
-            {[
-              {
-                title: "Public Address Systems",
-                desc: "High-intelligibility audio systems with emergency announcement priority and multi-zone control."
-              },
-              {
-                title: "Passenger Information Systems",
-                desc: "Real-time dynamic LED and TFT displays delivering accurate journey information."
-              },
-              {
-                title: "Integrated Platform Information Systems",
-                desc: "Advanced IPIS solutions providing live train status and platform management."
-              },
-              {
-                title: "CCTV Surveillance Solutions",
-                desc: "Rugged, high-definition video surveillance systems engineered for harsh railway conditions."
-              }
-            ].map((item, index) => (
-              <div 
-                key={index}
-                className="group p-8 border border-gray-100 hover:border-[#00b0b9] rounded-3xl transition-all hover:-translate-y-1"
-              >
-                <div className="text-[#00b0b9] text-4xl mb-6 opacity-80 group-hover:opacity-100 transition-all">◉</div>
-                <h3 className="text-2xl font-semibold mb-4 text-[#0f2a4e]">{item.title}</h3>
-                <p className="text-gray-600 leading-relaxed">{item.desc}</p>
-              </div>
-            ))}
+    <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 md:gap-8">
+      {[
+        {
+          title: "Public Address Systems",
+          desc: "High-intelligibility audio systems with emergency announcement priority and multi-zone control.",
+          image: "/resources/pa/Main_Processing_unit.png",
+          tag: "PA System",
+        },
+        {
+          title: "Passenger Information Systems",
+          desc: "Real-time dynamic LED and TFT displays delivering accurate journey information.",
+          image: "/resources/product_images/1.png",
+          tag: "PIS Display",
+        },
+        {
+          title: "Integrated Platform Information Systems",
+          desc: "Advanced IPIS solutions providing live train status and platform management.",
+          image: "/resources/product_images/5.png",
+          tag: "IPIS",
+        },
+        {
+          title: "CCTV Surveillance Solutions",
+          desc: "Rugged, high-definition video surveillance systems engineered for harsh railway conditions.",
+          image: "/resources/product_images/6.png",
+          tag: "CCTV",
+        },
+      ].map((item, index) => (
+        <div
+          key={index}
+          className="group border border-gray-100 hover:border-[#00b0b9]
+                     hover:shadow-xl hover:shadow-[#00b0b9]/10
+                     hover:-translate-y-1 transition-all duration-300 overflow-hidden rounded-xl"
+        >
+          {/* Image Area */}
+          <div className="relative h-44 sm:h-52 bg-gray-50 overflow-hidden">
+            <img
+              src={item.image}
+              alt={item.title}
+              className="w-full h-full object-contain p-4 sm:p-6
+                         scale-95 group-hover:scale-110
+                         transition-transform duration-500 ease-out
+                         drop-shadow-md group-hover:drop-shadow-xl"
+            />
+
+            <div
+              className="absolute bottom-0 left-0 right-0 h-10
+                         bg-gradient-to-t from-white to-transparent
+                         pointer-events-none"
+            />
+          </div>
+
+          {/* Card Body */}
+          <div className="p-5 sm:p-6 md:p-8">
+            <div
+              className="h-[2px] w-0 group-hover:w-10 bg-[#00b0b9] mb-4
+                         transition-all duration-300 ease-out"
+            />
+
+            <h3
+              className="text-xl sm:text-2xl font-semibold mb-3 sm:mb-4
+                         text-[#0f2a4e] group-hover:text-[#00b0b9]
+                         transition-colors duration-200"
+            >
+              {item.title}
+            </h3>
+
+            <p className="text-sm sm:text-base text-gray-600 leading-relaxed">
+              {item.desc}
+            </p>
           </div>
         </div>
-      </section>
+      ))}
+    </div>
+  </div>
+</section>
 
       {/* Values Bar */}
-      <section className="bg-[#0f2a4e] py-16 text-white">
-        <div className="max-w-5xl mx-auto px-6 grid md:grid-cols-3 gap-10 text-center">
-          <div>
-            <div className="text-5xl font-light mb-4 text-[#00b0b9]">01</div>
-            <h4 className="text-xl font-medium mb-2">Make in India</h4>
-            <p className="text-gray-400">Proudly designed and manufactured in India</p>
-          </div>
-          <div>
-            <div className="text-5xl font-light mb-4 text-[#00b0b9]">02</div>
-            <h4 className="text-xl font-medium mb-2">Reliability First</h4>
-            <p className="text-gray-400">Built to withstand extreme railway environments</p>
-          </div>
-          <div>
-            <div className="text-5xl font-light mb-4 text-[#00b0b9]">03</div>
-            <h4 className="text-xl font-medium mb-2">Customer Centric</h4>
-            <p className="text-gray-400">From concept to after-sales support</p>
-          </div>
+      <section className="bg-[#0f2a4e] py-4 sm:py-6 md:py-8 text-white">
+  <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-10 text-center">
+      
+      <div className="flex flex-col items-center">
+        <div className="text-4xl sm:text-5xl font-light mb-3 md:mb-4 text-[#00b0b9]">
+          01
         </div>
-      </section>
+        <h4 className="text-lg sm:text-xl font-medium mb-2">
+          Make in India
+        </h4>
+        <p className="text-sm sm:text-base text-gray-400 max-w-xs">
+          Proudly designed and manufactured in India
+        </p>
+      </div>
+
+      <div className="flex flex-col items-center">
+        <div className="text-4xl sm:text-5xl font-light mb-3 md:mb-4 text-[#00b0b9]">
+          02
+        </div>
+        <h4 className="text-lg sm:text-xl font-medium mb-2">
+          Reliability First
+        </h4>
+        <p className="text-sm sm:text-base text-gray-400 max-w-xs">
+          Built to withstand extreme railway environments
+        </p>
+      </div>
+
+      <div className="flex flex-col items-center">
+        <div className="text-4xl sm:text-5xl font-light mb-3 md:mb-4 text-[#00b0b9]">
+          03
+        </div>
+        <h4 className="text-lg sm:text-xl font-medium mb-2">
+          Customer Centric
+        </h4>
+        <p className="text-sm sm:text-base text-gray-400 max-w-xs">
+          From concept to after-sales support
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
     </div>
   );
 }
