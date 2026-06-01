@@ -13,7 +13,7 @@ export default function SliderHomePage({
   slides,
   autoPlay = true,
   interval = 4500,
-  height = "h-[300px] sm:h-[400px] md:h-[480px]",
+  height = "h-[400px] sm:h-[450px] md:h-[480px]",
 }: SliderProps) {
   const [currentSlide, setCurrentSlide] = useState(0);
 

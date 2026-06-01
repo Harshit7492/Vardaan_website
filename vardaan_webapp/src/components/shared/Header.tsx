@@ -1,10 +1,27 @@
+
 "use client";
 
 import { useState, useEffect } from "react";
 
 // ─── Icons ──────────────────────────────────────────────────────────────────
+const ChevronDownIcon = () => (
+  <svg className="w-3.5 h-3.5 ml-1 transition-transform duration-200" fill="none" stroke="currentColor" strokeWidth={2.5} viewBox="0 0 24 24">
+    <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
+  </svg>
+);
 
-const MailIcon = () => (
+const MenuIcon = () => (
+  <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth={2} viewBox="0 0 24 24">
+    <path strokeLinecap="round" strokeLinejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+  </svg>
+);
+
+const CloseIcon = () => (
+  <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth={2} viewBox="0 0 24 24">
+    <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
+  </svg>
+);
+ const MailIcon = () => (
   <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
     <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z" />
     <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z" />
@@ -48,35 +65,20 @@ const GoogleIcon = () => (
   </svg>
 );
 
-const ChevronDownIcon = () => (
-  <svg className="w-3.5 h-3.5 ml-1 transition-transform duration-200" fill="none" stroke="currentColor" strokeWidth={2.5} viewBox="0 0 24 24">
-    <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
-  </svg>
-);
 
-const MenuIcon = () => (
-  <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth={2} viewBox="0 0 24 24">
-    <path strokeLinecap="round" strokeLinejoin="round" d="M4 6h16M4 12h16M4 18h16" />
-  </svg>
-);
 
-const CloseIcon = () => (
-  <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth={2} viewBox="0 0 24 24">
-    <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
-  </svg>
-);
 
-// ─── Logo SVG ────────────────────────────────────────────────────────────────
+
+// ─── ISO & Make-in-India badges (Desktop only) ──────────────────────────────
+
 
 const VardaanLogo = () => (
   <img
     src="/resources/header_images/logo1.png"
     alt="Vardaan Logo"
-    className="h-12 sm:h-14 md:h-16  w-auto object-contain flex-shrink-0"
+    className="h-12 sm:h-14 md:h-16 w-auto object-contain flex-shrink-0"
   />
 );
-
-// ─── ISO & Make-in-India badges (Desktop only) ──────────────────────────────
 
 const IsoBadge = () => (
   <img
@@ -95,7 +97,6 @@ const MakeInIndiaBadge = () => (
 );
 
 // ─── Nav items ───────────────────────────────────────────────────────────────
-
 interface DropdownItem {
   label: string;
   href: string;
@@ -134,7 +135,6 @@ const SOCIAL_LINKS = [
 ];
 
 // ─── Main Component ──────────────────────────────────────────────────────────
-
 export default function VardaanHeader() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
@@ -161,8 +161,13 @@ export default function VardaanHeader() {
     };
   }, [mobileOpen]);
 
-  const toggleDropdown = (label: string) => {
-    setOpenDropdown((prev) => (prev === label ? null : label));
+  // Desktop Dropdown Handlers
+  const handleMouseEnter = (label: string) => {
+    setOpenDropdown(label);
+  };
+
+  const handleMouseLeave = () => {
+    setOpenDropdown(null);
   };
 
   const closeMobileMenu = () => {
@@ -172,130 +177,105 @@ export default function VardaanHeader() {
 
   return (
     <>
-      <header className="w-full font-sans fixed top-0 left-0 right-0 z-50">
-       
-        {/* ── MAIN HEADER ─────────────────────────────────────────────────── */}
-        <div
-          className={`w-full bg-white transition-all duration-300 ${
-            scrolled ? "shadow-lg" : "shadow-sm"
-          } border-b border-gray-100`}
-        >
-          <div className="mx-auto px-1 sm:px-2 lg:px-4">
-            <div className="flex items-center justify-between py-1 sm:py-2 md:py-2">
-              {/* Logo */}
-              <a href="/" className="flex flex-col items-center group">
-  <VardaanLogo />
+      <header
+        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+          scrolled
+            ? "bg-white/95 backdrop-blur-md shadow-lg border-b border-gray-100"
+            : "bg-white shadow-sm border-b border-gray-100"
+        }`}
+      >
+        <div className="mx-auto px-4 sm:px-6 lg:px-8 py-2">
+          <div className="flex items-center justify-between h-20 md:h-18">
+            {/* Logo */}
+            <a href="/" className="flex flex-col items-center group shrink-0">
+              <VardaanLogo />
+              <span className="text-sm font-semibold text-gray-800 group-hover:text-[#00b0b9] transition-colors text-center">
+                Vardaan Electronics Industries
+              </span>
+            </a>
 
-  <span className=" text-center text-xs sm:text-s font-semibold text-gray-800">
-    Vardaan Electronics Industries
-  </span>
-</a>
-
-              {/* Badges (Desktop only) + Mobile menu toggle */}
-              <div className="flex items-center gap-2 sm:gap-4">
-                {/* Badges - visible only on desktop (md and above) */}
-                <div className="hidden md:flex items-center gap-2 lg:gap-3">
-                  <IsoBadge />
-                  <MakeInIndiaBadge />
-                </div>
-
-                {/* Mobile hamburger */}
-                <button
-                  className="md:hidden p-2 rounded-lg text-gray-600 hover:text-gray-900 hover:bg-gray-50 transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-[#00b0b9]"
-                  onClick={() => setMobileOpen(true)}
-                  aria-label="Open menu"
-                >
-                  <MenuIcon />
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        {/* ── DESKTOP NAVIGATION ──────────────────────────────────────────────── */}
-        <nav
-          className="w-full hidden md:block relative"
-          style={{ backgroundColor: "#1a3a6b" }}
-        >
-          <div className=" mx-auto px-4 sm:px-6 lg:px-8 flex justify-center">
-            <ul className="flex items-center gap-4 lg:gap-8 text-base lg:text-lg font-semibold">
+            {/* Desktop Navigation */}
+            <nav className="hidden md:flex items-center gap-10">
               {NAV_ITEMS.map((item) => (
-                <li
+                <div
                   key={item.label}
-                  className="relative"
-                  onMouseEnter={() => item.dropdown && setOpenDropdown(item.label)}
-                  onMouseLeave={() => setOpenDropdown(null)}
+                  className="relative group"
+                  onMouseEnter={() => item.dropdown && handleMouseEnter(item.label)}
+                  onMouseLeave={handleMouseLeave}
                 >
                   <a
                     href={item.href}
-                    className="flex items-center gap-1 px-4 py-4 text-sm font-medium text-white/90 hover:text-white hover:bg-white/10 transition-all duration-200"
-                    onClick={(e) => {
-                      if (item.dropdown) {
-                        e.preventDefault();
-                        toggleDropdown(item.label);
-                      }
-                    }}
+                    className="text-sm font-medium text-gray-700 hover:text-[#00b0b9] transition-colors relative py-2 flex items-center"
                   >
                     {item.label}
                     {item.dropdown && <ChevronDownIcon />}
+                    <span className="absolute -bottom-0 left-0 w-0 h-0.5 bg-[#00b0b9] transition-all duration-300 group-hover:w-full"></span>
                   </a>
 
                   {/* Desktop Dropdown */}
                   {item.dropdown && openDropdown === item.label && (
-                    <div
-                      className="absolute top-full left-0 z-50 min-w-[220px] bg-white shadow-xl rounded-b-lg overflow-hidden animate-fadeInDown"
-                      style={{ borderTop: "3px solid #00b0b9" }}
-                    >
+                    <div className="absolute left-0  w-56 bg-white rounded-xl shadow-xl border border-gray-100 py-2 z-50">
                       {item.dropdown.map((sub) => (
                         <a
                           key={sub.label}
                           href={sub.href}
-                          className="block px-5 py-3 text-sm text-gray-700 hover:bg-gray-50 hover:text-[#00b0b9] border-b border-gray-100 last:border-0 transition-all duration-200"
+                          className="block px-6 py-3 text-sm text-gray-700 hover:bg-gray-50 hover:text-[#00b0b9] transition-colors"
                         >
                           {sub.label}
                         </a>
                       ))}
                     </div>
                   )}
-                </li>
+                </div>
               ))}
-            </ul>
+            </nav>
+
+            {/* Badges - Desktop Only */}
+            <div className="hidden md:flex items-center gap-3">
+              <IsoBadge />
+              <MakeInIndiaBadge />
+            </div>
+
+            {/* Mobile Hamburger Menu Button */}
+            <button
+              onClick={() => setMobileOpen(true)}
+              className="md:hidden p-2 text-gray-700 hover:text-[#00b0b9] transition-colors"
+              aria-label="Open menu"
+            >
+              <MenuIcon />
+            </button>
           </div>
-        </nav>
+        </div>
       </header>
 
-      {/* Spacer to prevent content from hiding under fixed header */}
-      <div className="h-[100px] sm:h-[110px] md:h-[130px]"></div>
-
-      {/* ── MOBILE SIDEBAR MENU (Left Side) ─────────────────────────────────── */}
+      {/* ── MOBILE SIDEBAR MENU ─────────────────────────────────── */}
       <>
         {/* Overlay */}
         <div
-          className={`fixed inset-0 bg-black/50 z-50 transition-all duration-300 md:hidden ${
+          className={`fixed inset-0 bg-black/60 z-[60] transition-all duration-300 md:hidden ${
             mobileOpen ? "opacity-100 visible" : "opacity-0 invisible"
           }`}
           onClick={closeMobileMenu}
         />
 
-        {/* Sidebar - No badges */}
+        {/* Sidebar */}
         <div
-          className={`fixed top-0 left-0 bottom-0 w-[280px] sm:w-[320px] bg-[#1a3a6b] z-50 shadow-2xl transform transition-transform duration-300 ease-out md:hidden flex flex-col ${
+          className={`fixed top-0 left-0 bottom-0 w-[300px] bg-[#1a3a6b] z-[70] shadow-2xl transform transition-transform duration-300 ease-out md:hidden flex flex-col ${
             mobileOpen ? "translate-x-0" : "-translate-x-full"
           }`}
         >
           {/* Sidebar Header */}
-          <div className="flex items-center justify-between p-4 border-b border-white/20">
+          <div className="flex items-center justify-between p-5 border-b border-white/20">
             <VardaanLogo />
             <button
               onClick={closeMobileMenu}
               className="p-2 rounded-lg text-white/80 hover:text-white hover:bg-white/10 transition-all duration-200"
-              aria-label="Close menu"
             >
               <CloseIcon />
             </button>
           </div>
 
-          {/* Navigation Links - No badges section */}
+          {/* Navigation Links */}
           <div className="flex-1 overflow-y-auto py-4">
             <ul>
               {NAV_ITEMS.map((item) => (
@@ -303,34 +283,33 @@ export default function VardaanHeader() {
                   <div className="flex items-center justify-between">
                     <a
                       href={item.href}
-                      className="flex-1 px-5 py-3.5 text-sm font-medium text-white/90 hover:text-white hover:bg-white/10 transition-colors"
+                      className="flex-1 px-6 py-4 text-base font-medium text-white/90 hover:text-white hover:bg-white/10 transition-colors"
                       onClick={() => !item.dropdown && closeMobileMenu()}
                     >
                       {item.label}
                     </a>
                     {item.dropdown && (
                       <button
-                        className="px-4 py-3.5 text-white/80 hover:text-white transition-colors"
+                        className="px-6 py-4 text-white/80 hover:text-white transition-colors"
                         onClick={() =>
                           setMobileDropdown((prev) =>
                             prev === item.label ? null : item.label
                           )
                         }
-                        aria-label={`Toggle ${item.label} submenu`}
                       >
                         <ChevronDownIcon />
                       </button>
                     )}
                   </div>
 
-                  {/* Mobile sub-menu */}
+                  {/* Mobile Dropdown */}
                   {item.dropdown && mobileDropdown === item.label && (
                     <div className="bg-[#0f2a4e] animate-slideDown">
                       {item.dropdown.map((sub) => (
                         <a
                           key={sub.label}
                           href={sub.href}
-                          className="block px-8 py-3 text-xs text-white/75 hover:text-white hover:bg-white/10 border-t border-white/10 transition-colors"
+                          className="block px-10 py-3.5 text-sm text-white/75 hover:text-white hover:bg-white/10 border-t border-white/10 transition-colors"
                           onClick={closeMobileMenu}
                         >
                           {sub.label}
@@ -343,16 +322,15 @@ export default function VardaanHeader() {
             </ul>
           </div>
 
-          {/* Social Links in Sidebar */}
-          <div className="p-4 border-t border-white/20">
-            <p className="text-white/60 text-xs mb-3 text-center">Follow Us</p>
-            <div className="flex items-center justify-center gap-4">
-              {SOCIAL_LINKS.map((s) => (
+          {/* Social Links */}
+          <div className="p-5 border-t border-white/20">
+            <p className="text-white/60 text-xs mb-4 text-center">Follow Us</p>
+            <div className="flex items-center justify-center gap-5">
+              {SOCIAL_LINKS.map((s:any, index) => (
                 <a
                   key={s.label}
                   href={s.href}
-                  aria-label={s.label}
-                  className="text-white/70 hover:text-[#00b0b9] transition-colors p-1"
+                  className="text-white/70 hover:text-[#00b0b9] transition-colors"
                 >
                   {s.icon}
                 </a>
@@ -364,30 +342,9 @@ export default function VardaanHeader() {
 
       {/* CSS Animations */}
       <style jsx>{`
-        @keyframes fadeInDown {
-          from {
-            opacity: 0;
-            transform: translateY(-10px);
-          }
-          to {
-            opacity: 1;
-            transform: translateY(0);
-          }
-        }
-        
         @keyframes slideDown {
-          from {
-            opacity: 0;
-            max-height: 0;
-          }
-          to {
-            opacity: 1;
-            max-height: 500px;
-          }
-        }
-        
-        .animate-fadeInDown {
-          animation: fadeInDown 0.2s ease-out;
+          from { opacity: 0; max-height: 0; }
+          to { opacity: 1; max-height: 500px; }
         }
         
         .animate-slideDown {

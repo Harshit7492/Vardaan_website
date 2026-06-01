@@ -39,7 +39,10 @@ export default function RootLayout({
     >
       <body className="min-h-full flex flex-col font-sans">
         <Header />
-        <main className="flex-grow flex flex-col w-full">{children}</main>
+        {/* Add padding-top to account for fixed header height */}
+        <main className="flex-grow flex flex-col w-full pt-[80px] md:pt-[72px]">
+          {children}
+        </main>
         <Footer />
       </body>
     </html>
