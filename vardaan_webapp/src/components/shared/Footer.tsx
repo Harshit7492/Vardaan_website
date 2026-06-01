@@ -206,12 +206,12 @@ export default function VardaanFooter() {
         Terms & Conditions
       </a>
 
-      <a
+      {/* <a
         href="/cookies"
         className="text-white/80 hover:text-white transition-colors"
       >
         Cookie Policy
-      </a>
+      </a> */}
 
       {/* <a
         href="/sitemap"

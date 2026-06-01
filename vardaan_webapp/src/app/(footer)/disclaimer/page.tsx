@@ -346,25 +346,7 @@ export default function Disclaimer() {
             ))}
           </div>
 
-          <div
-            className="w-full px-6 sm:px-10 md:px-16 py-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-t border-slate-100"
-            style={{ background: "#f8fafc" }}
-          >
-            <p className="text-xs text-slate-400">
-              © {new Date().getFullYear()} Vardaan Electronics Industries Pvt. Ltd. · All rights reserved.
-            </p>
-            <div className="flex gap-6">
-              <a href="/terms" className="text-xs hover:text-[#00b0b9] transition-colors" style={{ color: "#94a3b8" }}>
-                Terms
-              </a>
-              <a href="/privacy" className="text-xs hover:text-[#00b0b9] transition-colors" style={{ color: "#94a3b8" }}>
-                Privacy
-              </a>
-              <a href="/cookie-policy" className="text-xs hover:text-[#00b0b9] transition-colors" style={{ color: "#94a3b8" }}>
-                Cookies
-              </a>
-            </div>
-          </div>
+       
         </div>
       </div>
     </main>

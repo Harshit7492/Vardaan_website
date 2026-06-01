@@ -360,17 +360,7 @@ export default function CookiePolicy() {
             ))}
           </div>
 
-          <div
-            className="w-full px-6 sm:px-10 md:px-16 py-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-t border-slate-100"
-            style={{ background: "#f8fafc" }}
-          >
-            <p className="text-xs text-slate-400">
-              © {new Date().getFullYear()} Vardaan Electronics Industries Pvt. Ltd. · All rights reserved.
-            </p>
-            <p className="text-xs" style={{ color: "#00b0b9" }}>
-              Cookie Policy v2.0
-            </p>
-          </div>
+         
         </div>
       </div>
     </main>
