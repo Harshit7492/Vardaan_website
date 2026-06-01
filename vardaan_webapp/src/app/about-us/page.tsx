@@ -163,7 +163,7 @@ export default function AboutUsPage() {
         {
           title: "CCTV Surveillance Solutions",
           desc: "Rugged, high-definition video surveillance systems engineered for harsh railway conditions.",
-          image: "/resources/product_images/6.png",
+          image: "/resources/CCTV/CCTV2.png",
           tag: "CCTV",
         },
       ].map((item, index) => (
