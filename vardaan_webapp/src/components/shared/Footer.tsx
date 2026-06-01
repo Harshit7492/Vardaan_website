@@ -213,12 +213,12 @@ export default function VardaanFooter() {
         Cookie Policy
       </a>
 
-      <a
+      {/* <a
         href="/sitemap"
         className="text-white/80 hover:text-white transition-colors"
       >
         Sitemap
-      </a>
+      </a> */}
 
       <a
         href="/disclaimer"
