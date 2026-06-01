@@ -188,7 +188,7 @@ export default function CctvPage() {
           <div className="absolute top-1/2 left-1/2 w-80 h-80 rounded-full bg-white/5 animate-pulse delay-700"></div>
         </div>
         
-        <div className="relative max-w-7xl mx-auto px-6 py-20 md:py-28 lg:py-32">
+        <div className="relative  mx-auto px-6 py-20 md:py-28 lg:py-32">
           <div className={`text-center transition-all duration-1000 ${animate ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}>
             <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-5 py-2 rounded-full mb-6">
               <span className="w-2 h-2 bg-[#0da89e] rounded-full animate-pulse"></span>
@@ -235,7 +235,7 @@ export default function CctvPage() {
 
       {/* Introduction Section */}
       <section className="py-16 bg-gray-50">
-        <div className="max-w-4xl mx-auto px-6">
+        <div className=" mx-auto px-6">
           <div className={`text-center transition-all duration-700 ${animate ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}>
             <span className="text-[#0da89e] text-sm font-semibold tracking-wider uppercase">Overview</span>
             <h2 className="text-2xl md:text-3xl font-bold text-[#212261] mt-2 mb-6">
@@ -253,7 +253,7 @@ export default function CctvPage() {
 
       {/* Key Features Section */}
       <section className="py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className=" mx-auto px-6">
           <div className="text-center mb-12">
             <span className="text-[#0da89e] text-sm font-semibold tracking-wider uppercase">Advanced Technology</span>
             <h2 className="text-3xl md:text-4xl font-bold text-[#212261] mt-2 mb-4">
@@ -289,7 +289,7 @@ export default function CctvPage() {
 
       {/* Product Grid Section */}
       <section className="py-20 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className=" mx-auto px-6">
           <div className="text-center mb-12">
             <span className="text-[#0da89e] text-sm font-semibold tracking-wider uppercase">Product Portfolio</span>
             <h2 className="text-3xl md:text-4xl font-bold text-[#212261] mt-2 mb-4">
@@ -363,7 +363,7 @@ export default function CctvPage() {
 
       {/* Technical Specifications Section */}
       <section className="py-16 bg-white">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className=" mx-auto px-6">
           <div className="text-center mb-12">
             <span className="text-[#0da89e] text-sm font-semibold tracking-wider uppercase">Technical Excellence</span>
             <h2 className="text-2xl md:text-3xl font-bold text-[#212261] mt-2 mb-4">
@@ -405,7 +405,7 @@ export default function CctvPage() {
 
       {/* Trust & Compliance Section */}
       <section className="py-16 bg-gradient-to-r from-[#0f2a4e] to-[#1a3a6b] text-white">
-        <div className="max-w-7xl mx-auto px-6 text-center">
+        <div className=" mx-auto px-6 text-center">
           <span className="text-[#0da89e] text-sm font-semibold tracking-wider uppercase">Quality Assurance</span>
           <h2 className="text-2xl md:text-3xl font-bold mt-2 mb-6">
             Certified Railway Security Solutions
