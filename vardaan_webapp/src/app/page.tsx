@@ -185,85 +185,131 @@ export default function AboutSection() {
         
         <div className=" mx-auto px-6">
           {/* HERO GRID */}
-          <div className="grid lg:grid-cols-2 gap-12 lg:gap-[72px] items-center mb-20" ref={heroRef}>
-            
-            {/* Image Column - Left */}
-            <div className={`transition-all duration-700 delay-100 ${
-              heroInView ? "opacity-100 translate-x-0" : "opacity-0 -translate-x-7"
-            }`}>
-              <div className="relative">
-                {/* Corner accents */}
-                <div className="absolute -top-3 -left-3 w-16 h-16 border-t-3 border-l-3 border-[#00b0b9] rounded-tl-md pointer-events-none" />
-                <div className="absolute -bottom-3 -right-3 w-16 h-16 border-b-3 border-r-3 border-[#0f2a4e] rounded-br-md pointer-events-none" />
-                
-                {/* Est. Badge */}
-                <div className="absolute top-5 -left-5 bg-[#0f2a4e] text-white rounded-xl px-5 py-3 shadow-lg z-10">
-                  <div className="text-[10px] font-semibold tracking-wider uppercase text-white/60 mb-0.5">Established</div>
-                  <div className="text-2xl font-extrabold text-[#00b0b9] leading-none">2021</div>
-                </div>
-                
-                {/* Main Image */}
-                <div className="rounded-2xl overflow-hidden bg-gradient-to-br from-[#0d2444] via-[#163966] to-[#00b0b9] relative">
-                  <img
-                    src="/resources/company.png"
-                    alt="Vardaan Electronics Industries building"
-                    className="w-full aspect-[4/3] object-cover"
-                    loading="lazy"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-br from-[#0f2a4e]/20 to-transparent pointer-events-none" />
-                </div>
-                
-                {/* ISO Badge */}
-                <div className="absolute bottom-5 -right-5 bg-white border border-gray-200 rounded-xl px-4 py-3 flex items-center gap-3 shadow-lg z-10">
-                  <div className="w-10 h-10 bg-gradient-to-br from-[#00b0b9] to-[#0097a7] rounded-xl flex items-center justify-center flex-shrink-0">
-                    <svg className="w-5.5 h-5.5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round">
-                      <path d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
-                    </svg>
-                  </div>
-                  <div>
-                    <strong className="block text-sm font-bold text-[#0f2a4e] leading-tight">ISO 9001 Certified</strong>
-                    <span className="text-[11px] text-gray-500">Quality Management</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-            
-            {/* Content Column - Right */}
-            <div className={`transition-all duration-700 delay-150 ${
-              heroInView ? "opacity-100 translate-x-0" : "opacity-0 translate-x-7"
-            }`}>
-              {/* Eyebrow */}
-              <div className="inline-flex items-center gap-2 bg-[#edfcfd] text-[#007a82] text-[11.5px] font-bold tracking-[0.1em] uppercase px-4 py-1.5 rounded-full border border-[#b6eef1] mb-5">
-                <span className="w-1.5 h-1.5 rounded-full bg-[#00b0b9] animate-pulse" />
-                About Vardaan Electronics
-              </div>
-              
-              {/* Heading */}
-              <h2 className="text-[clamp(28px,3.5vw,38px)] font-extrabold text-[#0f2a4e] leading-tight tracking-tight mb-4">
-                Railway Electronics{" "}
-                <span className="text-[#00b0b9] relative inline-block after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-full after:h-0.5 after:bg-[#00b0b9]/30 after:rounded-sm">
-                  Reimagined
-                </span>
-                <br />
-                for the Modern Era
-              </h2>
-              
-              {/* Description */}
-              <p className="text-[15.5px] text-gray-500 leading-relaxed mb-9 max-w-md">
-                Vardaan Electronics Industries Pvt. Ltd. is an ISO&nbsp;9001 certified
-                company established in 2021. We specialize in IPIS, PA, PIS,
-                infotainment systems, and CCTV solutions for Rolling Stock applications
-                — built for precision, engineered for reliability.
-              </p>
-              
-              {/* Stats */}
-              <div className="grid grid-cols-3 gap-3.5 mb-9" ref={statsRef}>
-                <StatCard value={3} suffix="+" label="Years Active" delay={0} animate={statsInView} />
-                <StatCard value={58} suffix="+" label="Products" delay={100} animate={statsInView} />
-                <StatCard value={4} suffix="" label="Core Systems" delay={200} animate={statsInView} />
-              </div>
-            </div>
-          </div>
+         <div
+  className="grid grid-cols-1 lg:grid-cols-2 gap-8 sm:gap-10 lg:gap-[72px] items-center mb-10"
+  ref={heroRef}
+>
+  {/* Image Column - Left */}
+  <div
+    className={`transition-all duration-700 delay-100 ${
+      heroInView ? "opacity-100 translate-x-0" : "opacity-0 -translate-x-7"
+    }`}
+  >
+    <div className="relative">
+      {/* Corner accents */}
+      <div className="absolute -top-2 sm:-top-3 -left-2 sm:-left-3 w-12 sm:w-16 h-12 sm:h-16 border-t-3 border-l-3 border-[#00b0b9] rounded-tl-md pointer-events-none" />
+      <div className="absolute -bottom-2 sm:-bottom-3 -right-2 sm:-right-3 w-12 sm:w-16 h-12 sm:h-16 border-b-3 border-r-3 border-[#0f2a4e] rounded-br-md pointer-events-none" />
+
+      {/* Est. Badge */}
+      <div className="absolute top-3 sm:top-5 -left-3 sm:-left-5 bg-[#0f2a4e] text-white rounded-xl px-3 sm:px-5 py-2 sm:py-3 shadow-lg z-10">
+        <div className="text-[9px] sm:text-[10px] font-semibold tracking-wider uppercase text-white/60 mb-0.5">
+          Established
+        </div>
+        <div className="text-xl sm:text-2xl font-extrabold text-[#00b0b9] leading-none">
+          2021
+        </div>
+      </div>
+
+      {/* Main Image */}
+      <div className="rounded-2xl overflow-hidden bg-gradient-to-br from-[#0d2444] via-[#163966] to-[#00b0b9] relative">
+        <img
+          src="/resources/company.png"
+          alt="Vardaan Electronics Industries building"
+          className="w-full aspect-[4/3] object-cover"
+          loading="lazy"
+        />
+        <div className="absolute inset-0 bg-gradient-to-br from-[#0f2a4e]/20 to-transparent pointer-events-none" />
+      </div>
+
+      {/* ISO Badge */}
+      <div className="absolute bottom-3 sm:bottom-5 -right-3 sm:-right-5 bg-white border border-gray-200 rounded-xl px-3 sm:px-4 py-2 sm:py-3 flex items-center gap-2 sm:gap-3 shadow-lg z-10">
+        <div className="w-8 sm:w-10 h-8 sm:h-10 bg-gradient-to-br from-[#00b0b9] to-[#0097a7] rounded-xl flex items-center justify-center flex-shrink-0">
+          <svg
+            className="w-4.5 sm:w-5.5 h-4.5 sm:h-5.5 text-white"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth={1.8}
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          >
+            <path d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+          </svg>
+        </div>
+
+        <div>
+          <strong className="block text-xs sm:text-sm font-bold text-[#0f2a4e] leading-tight">
+            ISO 9001 Certified
+          </strong>
+          <span className="text-[10px] sm:text-[11px] text-gray-500">
+            Quality Management
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  {/* Content Column - Right */}
+  <div
+    className={`transition-all duration-700 delay-150 ${
+      heroInView ? "opacity-100 translate-x-0" : "opacity-0 translate-x-7"
+    }`}
+  >
+    {/* Eyebrow */}
+    <div className="inline-flex items-center gap-2 bg-[#edfcfd] text-[#007a82] text-[10px] sm:text-[11.5px] font-bold tracking-[0.1em] uppercase px-2 py-1.5 rounded-full border border-[#b6eef1] mb-4 sm:mb-5">
+      <span className="w-1.5 h-1.5 rounded-full bg-[#00b0b9] animate-pulse" />
+      About Vardaan Electronics
+    </div>
+
+    {/* Heading */}
+    <h2 className="text-[clamp(24px,5vw,38px)] font-extrabold text-[#0f2a4e] leading-tight tracking-tight mb-4">
+      Railway Electronics{" "}
+      <span className="text-[#00b0b9] relative inline-block after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-full after:h-0.5 after:bg-[#00b0b9]/30 after:rounded-sm">
+        Reimagined
+      </span>
+      <br />
+      for the Modern Era
+    </h2>
+
+    {/* Description */}
+    <p className="text-[14px] sm:text-[15.5px] text-gray-500 leading-relaxed mb-7 sm:mb-9">
+      Vardaan Electronics Industries Pvt. Ltd. is an ISO 9001 certified
+      company established in 2021. We specialize in IPIS, PA, PIS,
+      infotainment systems, and CCTV solutions for Rolling Stock applications
+      — built for precision, engineered for reliability.
+    </p>
+
+    {/* Stats */}
+    <div
+  className="grid grid-cols-1 xs:grid-cols-2 sm:grid-cols-3 gap-4 sm:gap-3.5 mb-8 sm:mb-9"
+  ref={statsRef}
+>
+  <StatCard
+    value={3}
+    suffix="+"
+    label="Years Active"
+    delay={0}
+    animate={statsInView}
+  />
+
+  <StatCard
+    value={58}
+    suffix="+"
+    label="Products"
+    delay={100}
+    animate={statsInView}
+  />
+
+  <StatCard
+    value={4}
+    suffix=""
+    label="Core Systems"
+    delay={200}
+    animate={statsInView}
+  />
+</div>
+  </div>
+</div>
           
           {/* EXPERTISE CARDS */}
           <div className="grid md:grid-cols-3 gap-5" ref={cardsRef}>

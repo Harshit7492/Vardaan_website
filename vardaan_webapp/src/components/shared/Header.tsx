@@ -186,7 +186,7 @@ export default function VardaanHeader() {
               <a href="/" className="flex flex-col items-center group">
   <VardaanLogo />
 
-  <span className=" text-center text-xs sm:text-sm font-semibold text-gray-800">
+  <span className=" text-center text-xs sm:text-s font-semibold text-gray-800">
     Vardaan Electronics Industries
   </span>
 </a>
