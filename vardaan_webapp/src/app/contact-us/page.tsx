@@ -75,43 +75,60 @@ export default function ContactUsPage() {
     <div className="min-h-screen bg-white font-sans overflow-x-hidden">
       
       {/* Hero Section with Background Image */}
-      <section className="relative h-[60vh] md:h-[70vh] flex items-center justify-center overflow-hidden">
-        {/* Background Image */}
-        <div className="absolute inset-0">
-          <img
-            src="/resources/Customers/background.jpg"
-            alt="Contact Us Background"
-            className="w-full h-full object-cover"
-            onError={(e) => {
-              e.currentTarget.src = "https://images.unsplash.com/photo-1578575437130-527eed3abb74?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80";
-            }}
-          />
-          <div className="absolute inset-0 bg-gradient-to-br from-[#0f2a4e]/50 via-[#1a3a6b]/20 to-[#0da89e]/10" />
-        </div>
+      <section className="relative h-[55vh] sm:h-[60vh] md:h-[70vh] flex items-center justify-center overflow-hidden">
+  
+  {/* Background Image */}
+  <div className="absolute inset-0">
+    <img
+      src="/resources/Customers/background.jpg"
+      alt="Contact Us Background"
+      className="w-full h-full object-cover"
+      onError={(e) => {
+        e.currentTarget.src =
+          "https://images.unsplash.com/photo-1578575437130-527eed3abb74?auto=format&fit=crop&w=2070&q=80";
+      }}
+    />
+    <div className="absolute inset-0 bg-gradient-to-br from-[#0f2a4e]/60 sm:from-[#0f2a4e]/50 via-[#1a3a6b]/30 to-[#0da89e]/20" />
+  </div>
 
-        {/* Hero Content */}
-        <div className={`relative z-10  mx-auto px-6 text-center transition-all duration-1000 ${visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
-          <div className="inline-block mb-6 px-6 py-2.5 bg-white/10 backdrop-blur-md border border-white/20 rounded-full text-sm tracking-widest text-white">
-            GET IN TOUCH
-          </div>
-          
-          <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-white tracking-tighter mb-6">
-            How Can We Help?
-          </h1>
-          
-          <p className="text-lg md:text-xl text-gray-200 max-w-2xl mx-auto leading-relaxed">
-            Have questions about our railway electronics solutions? 
-            Our team is here to assist you with expert guidance and support.
-          </p>
-        </div>
+  {/* Hero Content */}
+  <div
+    className={`relative z-10 mx-auto px-4 sm:px-6 text-center transition-all duration-1000 ${
+      visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
+    }`}
+  >
+    <div className="inline-block mb-5 sm:mb-6 px-4 sm:px-6 py-2 bg-white/10 backdrop-blur-md border border-white/20 rounded-full text-xs sm:text-sm tracking-widest text-white">
+      GET IN TOUCH
+    </div>
 
-        {/* Scroll Indicator */}
-        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
-          <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
-            <path strokeLinecap="round" strokeLinejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
-          </svg>
-        </div>
-      </section>
+    <h1 className="text-3xl sm:text-4xl md:text-6xl lg:text-7xl font-bold text-white tracking-tight mb-4 sm:mb-6 leading-tight">
+      How Can We Help?
+    </h1>
+
+    <p className="text-sm sm:text-lg md:text-xl text-gray-200 max-w-2xl mx-auto leading-relaxed px-2">
+      Have questions about our railway electronics solutions? Our team is here
+      to assist you with expert guidance and support.
+    </p>
+  </div>
+
+  {/* Scroll Indicator */}
+  <div className="absolute bottom-5 sm:bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
+    <svg
+      className="w-5 h-5 sm:w-6 sm:h-6 text-white"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      viewBox="0 0 24 24"
+    >
+      <path
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        d="M19 14l-7 7m0 0l-7-7m7 7V3"
+      />
+    </svg>
+  </div>
+
+</section>
 
       {/* Contact Form & Map Section */}
       <section className="py-16 md:py-24 bg-white">

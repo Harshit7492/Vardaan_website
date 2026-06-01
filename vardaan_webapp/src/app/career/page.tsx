@@ -120,60 +120,96 @@ export default function CareerPage() {
       
       {/* Hero Section */}
       <section className="relative bg-gradient-to-br from-[#0f2a4e] via-[#1a3a6b] to-[#0da89e] text-white overflow-hidden">
-        <div className="absolute inset-0 overflow-hidden">
-          <div className="absolute -top-32 -right-32 w-80 h-80 rounded-full bg-white/5 animate-pulse"></div>
-          <div className="absolute bottom-20 left-20 w-96 h-96 rounded-full bg-white/5 animate-pulse delay-1000"></div>
-          <div className="absolute top-1/3 right-1/4 w-64 h-64 rounded-full bg-white/5 animate-pulse delay-700"></div>
-        </div>
-        
-        <div className="relative  mx-auto px-6 py-20 md:py-28 lg:py-32">
-          <div className={`text-center transition-all duration-1000 ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}>
-            <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-5 py-2 rounded-full mb-6">
-              <span className="w-2 h-2 bg-[#0da89e] rounded-full animate-pulse"></span>
-              <span className="text-xs font-semibold uppercase tracking-wider">We're Hiring</span>
-            </div>
-            
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 tracking-tight">
-              Join Our Team
-            </h1>
-            
-            <p className="text-lg md:text-xl text-white/80  mx-auto leading-relaxed">
-              Build the future of railway technology with Vardaan Electronics
-            </p>
-          </div>
-        </div>
-        
-        <div className="absolute bottom-0 left-0 right-0">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120" fill="white" className="w-full">
-            <path d="M0,64L80,69.3C160,75,320,85,480,80C640,75,800,53,960,48C1120,43,1280,53,1360,58.7L1440,64L1440,120L1360,120C1280,120,1120,120,960,120C800,120,640,120,480,120C320,120,160,120,80,120L0,120Z"></path>
-          </svg>
-        </div>
-      </section>
+  
+  {/* Background Animation */}
+  <div className="absolute inset-0 overflow-hidden">
+    <div className="absolute -top-24 sm:-top-32 -right-20 sm:-right-32 w-60 sm:w-80 h-60 sm:h-80 rounded-full bg-white/5 animate-pulse" />
+    <div className="absolute bottom-10 sm:bottom-20 left-10 sm:left-20 w-72 sm:w-96 h-72 sm:h-96 rounded-full bg-white/5 animate-pulse delay-1000" />
+    <div className="absolute top-1/3 right-1/4 w-48 sm:w-64 h-48 sm:h-64 rounded-full bg-white/5 animate-pulse delay-700" />
+  </div>
 
-      {/* Stats Section */}
+  <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 md:py-28 lg:py-32">
+    
+    <div
+      className={`text-center transition-all duration-1000 ${
+        visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
+      }`}
+    >
+      
+      {/* Badge */}
+      <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 sm:px-5 py-2 rounded-full mb-5 sm:mb-6">
+        <span className="w-2 h-2 bg-[#0da89e] rounded-full animate-pulse" />
+        <span className="text-[10px] sm:text-xs font-semibold uppercase tracking-wider">
+          We're Hiring
+        </span>
+      </div>
+
+      {/* Heading */}
+      <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-4 sm:mb-6 tracking-tight leading-tight">
+        Join Our Team
+      </h1>
+
+      {/* Subtitle */}
+      <p className="text-sm sm:text-lg md:text-xl text-white/80 mx-auto leading-relaxed px-2">
+  Build the future of railway technology with Vardaan Electronics. We are shaping
+  next-generation intelligent railway systems through innovation, precision engineering,
+  and advanced electronic solutions. Join us in creating safer, smarter, and more
+  connected rail networks that power India’s transportation future.
+</p>
+
+    </div>
+  </div>
+
+  {/* Wave */}
+  <div className="absolute bottom-0 left-0 right-0 leading-none">
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 1440 120"
+      fill="white"
+      className="w-full h-auto"
+      preserveAspectRatio="none"
+    >
+      <path d="M0,64L80,69.3C160,75,320,85,480,80C640,75,800,53,960,48C1120,43,1280,53,1360,58.7L1440,64L1440,120L1360,120C1280,120,1120,120,960,120C800,120,640,120,480,120C320,120,160,120,80,120L0,120Z" />
+    </svg>
+  </div>
+
+</section>
+
     
 
       {/* Why Join Section */}
-      <section className="py-16 bg-gray-50">
-        <div className=" mx-auto px-6">
-          <div className={`text-center transition-all duration-700 ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}>
-            <span className="text-[#0da89e] text-sm font-semibold tracking-wider uppercase">Careers</span>
-            <h2 className="text-2xl md:text-3xl font-bold text-[#212261] mt-2 mb-6">
-              Why Join Vardaan?
-            </h2>
-            <div className="w-20 h-1 bg-[#0da89e] mx-auto mb-8 rounded-full"></div>
-            <p className="text-gray-600 text-base md:text-lg leading-relaxed">
-              Vardaan Electronics Industries Pvt. Ltd. is continually looking for
-              creative, energetic, and highly analytical minds to join our R&D and
-              production units in Noida. We offer a dynamic work environment where
-              innovation and excellence are always encouraged, with opportunities to
-              work on cutting-edge railway technology that impacts millions of passengers daily.
-            </p>
-          </div>
-        </div>
-      </section>
+     <section className="py-10 sm:py-14 md:py-16 bg-gray-50">
+  <div className="mx-auto px-4 sm:px-6">
+    
+    <div
+      className={`text-center transition-all duration-700 ${
+        visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+      }`}
+    >
+      
+      <span className="text-[#0da89e] text-xs sm:text-sm font-semibold tracking-wider uppercase">
+        Careers
+      </span>
 
-      {/* Current Openings Section */}
+      <h2 className="text-2xl sm:text-3xl md:text-3xl font-bold text-[#212261] mt-2 mb-4 sm:mb-6 leading-tight">
+        Why Join Vardaan?
+      </h2>
+
+      <div className="w-16 sm:w-20 h-1 bg-[#0da89e] mx-auto mb-6 sm:mb-8 rounded-full"></div>
+
+      <p className="text-sm sm:text-base md:text-lg text-gray-600 leading-relaxed px-1 sm:px-6 md:px-10">
+        Vardaan Electronics Industries Pvt. Ltd. is continually looking for
+        creative, energetic, and highly analytical minds to join our R&D and
+        production units in Noida. We offer a dynamic work environment where
+        innovation and excellence are always encouraged, with opportunities to
+        work on cutting-edge railway technology that impacts millions of
+        passengers daily.
+      </p>
+
+    </div>
+
+  </div>
+</section>
      
 
       {/* Resume Form Section */}

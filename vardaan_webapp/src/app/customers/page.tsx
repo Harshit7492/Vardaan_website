@@ -110,7 +110,7 @@ export default function CustomersPage() {
 
       {/* Introduction Section */}
       <section className="py-20 bg-white">
-        <div className="max-w-4xl mx-auto px-6 lg:px-8">
+        <div className=" mx-auto px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold text-[#212261] mb-4">
               Building India's Railway Legacy
@@ -128,134 +128,139 @@ export default function CustomersPage() {
       </section>      
 
       {/* Customers Grid Section */}
-      <section className="py-20 bg-gray-50">
-        <div className=" mx-auto px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <span className="text-[#0da89e] font-semibold tracking-wide uppercase text-sm">
-              Our Partners
-            </span>
-            <h2 className="text-3xl md:text-4xl font-bold text-[#212261] mt-2 mb-4">
-              Manufacturing Excellence Partners
-            </h2>
-            <p className="text-gray-600 max-w-2xl mx-auto">
-              Collaborating with India's most prestigious railway manufacturing units
-            </p>
+      <section className="py-12 sm:py-16 lg:py-20 bg-gray-50">
+  <div className="mx-auto px-4 sm:px-6 lg:px-8">
+    
+    <div className="text-center mb-10 sm:mb-12 lg:mb-16">
+      <span className="text-[#0da89e] font-semibold tracking-wide uppercase text-xs sm:text-sm">
+        Our Partners
+      </span>
+
+      <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-[#212261] mt-2 mb-4">
+        Manufacturing Excellence Partners
+      </h2>
+
+      <p className="text-sm sm:text-base text-gray-600 max-w-2xl mx-auto">
+        Collaborating with India's most prestigious railway manufacturing units
+      </p>
+    </div>
+
+    <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+      {CUSTOMERS.map((cust, index) => (
+        <div
+          key={cust.name}
+          className="group bg-white rounded-xl sm:rounded-2xl border border-gray-200 overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500 hover:-translate-y-2"
+        >
+          {/* Image Section */}
+          <div className="relative h-48 sm:h-56 overflow-hidden bg-gray-100">
+            <img
+              src={cust.image}
+              alt={cust.name}
+              className="w-full h-full object-contain p-4 sm:p-6 group-hover:scale-105 transition-transform duration-500"
+            />
+
+            <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            {CUSTOMERS.map((cust, index) => (
-              <div
-                key={cust.name}
-                className="group bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500 hover:-translate-y-2"
-              >
-                <div className="relative h-56 overflow-hidden bg-gray-100">
-                  <img
-                    src={cust.image}
-                    alt={cust.name}
-                    className="w-full h-full object-contain p-6 group-hover:scale-105 transition-transform duration-500"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                </div>
-                
-                <div className="p-8">
-                  <div className="flex justify-between items-start mb-3">
-                    <h3 className="text-xl font-bold text-[#212261] group-hover:text-[#0da89e] transition-colors">
-                      {cust.name}
-                    </h3>
-                    <span className="text-xs text-gray-400 bg-gray-100 px-2 py-1 rounded">
-                      Est. {cust.founded}
-                    </span>
-                  </div>
-                  
-                  <div className="flex items-center gap-1 text-gray-500 text-sm mb-4">
-                    <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                      <path d="M12,2C8.13,2,5,5.13,5,9c0,5.25,7,13,7,13s7-7.75,7-13C19,5.13,15.87,2,12,2z M12,11.5c-1.38,0-2.5-1.12-2.5-2.5 s1.12-2.5,2.5-2.5s2.5,1.12,2.5,2.5S13.38,11.5,12,11.5z"/>
-                    </svg>
-                    <span>{cust.location}</span>
-                  </div>
-                  
-                  <p className="text-gray-600 text-sm leading-relaxed mb-4">
-                    {cust.desc}
-                  </p>
-                  
-                  <div className="pt-4 border-t border-gray-100">
-                    <span className="inline-block px-3 py-1 bg-[#0da89e]/10 text-[#0da89e] text-xs font-semibold rounded-full">
-                      {cust.specialty}
-                    </span>
-                  </div>
-                </div>
-              </div>
-            ))}
+          {/* Content */}
+          <div className="p-5 sm:p-6 lg:p-8">
+            <div className="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-2 mb-3">
+              <h3 className="text-lg sm:text-xl font-bold text-[#212261] group-hover:text-[#0da89e] transition-colors">
+                {cust.name}
+              </h3>
+
+              <span className="text-xs text-gray-400 bg-gray-100 px-2 py-1 rounded w-fit">
+                Est. {cust.founded}
+              </span>
+            </div>
+
+            <div className="flex items-center gap-1 text-gray-500 text-xs sm:text-sm mb-4">
+              <svg className="w-4 h-4 fill-current flex-shrink-0" viewBox="0 0 24 24">
+                <path d="M12,2C8.13,2,5,5.13,5,9c0,5.25,7,13,7,13s7-7.75,7-13C19,5.13,15.87,2,12,2z M12,11.5c-1.38,0-2.5-1.12-2.5-2.5s1.12-2.5,2.5-2.5s2.5,1.12,2.5,2.5S13.38,11.5,12,11.5z" />
+              </svg>
+              <span>{cust.location}</span>
+            </div>
+
+            <p className="text-sm sm:text-base text-gray-600 leading-relaxed mb-4">
+              {cust.desc}
+            </p>
+
+            <div className="pt-4 border-t border-gray-100">
+              <span className="inline-block px-3 py-1 bg-[#0da89e]/10 text-[#0da89e] text-xs font-semibold rounded-full">
+                {cust.specialty}
+              </span>
+            </div>
           </div>
         </div>
-      </section>
+      ))}
+    </div>
+
+  </div>
+</section>
 
       {/* Technology Impact Section */}
-      <section className="py-20 bg-white">
-        <div className=" mx-auto px-6 lg:px-8">
-          <div className="grid md:grid-cols-2 gap-12 items-center">
-            <div>
-              <span className="text-[#0da89e] font-semibold tracking-wide uppercase text-sm">
-                Our Impact
+    <section className="py-4 sm:py-6 lg:py-8 bg-white">
+  <div className=" mx-auto px-4 sm:px-6 lg:px-8">
+    
+    <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 items-center">
+
+      {/* Left Content */}
+      <div className="text-center md:text-left">
+        <span className="text-[#0da89e] font-semibold tracking-wide uppercase text-xs sm:text-sm">
+          Our Impact
+        </span>
+
+        <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-[#212261] mt-2 mb-4 sm:mb-6 leading-tight">
+          Transforming Indian Railways
+        </h2>
+
+        <p className="text-sm sm:text-base text-gray-600 leading-relaxed mb-6 sm:mb-8">
+          With decades of expertise in railway electronics, Vardaan has been at the
+          forefront of India's railway modernization journey. Our comprehensive range
+          of products — from Passenger Information Systems to advanced CCTV surveillance
+          — are engineered to meet the rigorous demands of Indian railway operations.
+        </p>
+
+        <div className="space-y-3 sm:space-y-4">
+          {[
+            "100% indigenous manufacturing",
+            "ISO 9001:2015 certified facilities",
+            "RDSO approved products",
+            "24/7 technical support network"
+          ].map((item, idx) => (
+            <div key={idx} className="flex items-start gap-3">
+              <div className="w-5 h-5 bg-[#0da89e] rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg className="w-3 h-3 text-white" fill="currentColor" viewBox="0 0 20 20">
+                  <path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" />
+                </svg>
+              </div>
+
+              <span className="text-sm sm:text-base text-gray-700 leading-relaxed">
+                {item}
               </span>
-              <h2 className="text-3xl md:text-4xl font-bold text-[#212261] mt-2 mb-6">
-                Transforming Indian Railways
-              </h2>
-              <p className="text-gray-600 leading-relaxed mb-6">
-                With decades of expertise in railway electronics, Vardaan has been at the 
-                forefront of India's railway modernization journey. Our comprehensive range 
-                of products — from Passenger Information Systems to advanced CCTV surveillance 
-                — are engineered to meet the rigorous demands of Indian railway operations.
-              </p>
-              <div className="space-y-3">
-                {[
-                  "100% indigenous manufacturing",
-                  "ISO 9001:2015 certified facilities",
-                  "RDSO approved products",
-                  "24/7 technical support network"
-                ].map((item, idx) => (
-                  <div key={idx} className="flex items-center gap-3">
-                    <div className="w-5 h-5 bg-[#0da89e] rounded-full flex items-center justify-center">
-                      <svg className="w-3 h-3 text-white" fill="currentColor" viewBox="0 0 20 20">
-                        <path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/>
-                      </svg>
-                    </div>
-                    <span className="text-gray-700">{item}</span>
-                  </div>
-                ))}
-              </div>
             </div>
-            
-            <div className="relative">
-              <div className="absolute -inset-4 bg-gradient-to-r from-[#0da89e]/20 to-[#212261]/20 rounded-2xl blur-xl"></div>
-              <div className="relative bg-gray-100 rounded-2xl overflow-hidden">
-                <div className="aspect-video bg-gradient-to-br from-[#212261] to-[#0da89e] flex items-center justify-center">
-                  <img src="/resources/Customers/customer.jpg" alt="Technology Impact" className="w-full h-full object-cover opacity-90" />
-                </div>
-              
-              </div>
-            </div>
+          ))}
+        </div>
+      </div>
+
+      {/* Right Image */}
+      <div className="relative mt-6 md:mt-0">
+        <div className="absolute -inset-2 sm:-inset-4 bg-gradient-to-r from-[#0da89e]/20 to-[#212261]/20 rounded-2xl blur-xl" />
+
+        <div className="relative bg-gray-100 rounded-xl sm:rounded-2xl overflow-hidden">
+          <div className="aspect-[16/10] sm:aspect-video w-full">
+            <img
+              src="/resources/Customers/customer.jpg"
+              alt="Technology Impact"
+              className="w-full h-full object-cover"
+            />
           </div>
         </div>
-      </section>
+      </div>
 
-      {/* CTA Section */}
-      <section className="bg-[#212261] py-20">
-        <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
-            Ready to Transform Your Railway Operations?
-          </h2>
-          <p className="text-white/80 text-lg mb-8">
-            Join India's leading railway manufacturers in choosing Vardaan for reliable, 
-            innovative, and future-ready solutions.
-          </p>
-          <Link href="/contact-us" className="inline-block">
-          <button className="bg-[#0da89e] text-white px-8 py-3 rounded-full font-semibold hover:bg-[#0b8a82] transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1">
-            Partner With Us
-          </button>
-          </Link>
-        </div>
-      </section>
+    </div>
+  </div>
+</section>
     </div>
   );
 }

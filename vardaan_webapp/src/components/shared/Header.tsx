@@ -173,62 +173,23 @@ export default function VardaanHeader() {
   return (
     <>
       <header className="w-full font-sans fixed top-0 left-0 right-0 z-50">
-        {/* ── TOP BAR ─────────────────────────────────────────────────────── */}
-        <div
-          className="w-full transition-all duration-300"
-          style={{ backgroundColor: "#00b0b9" }}
-        >
-          <div className=" mx-auto px-3 sm:px-6 lg:px-8">
-            <div className="flex items-center justify-between h-8 sm:h-10">
-              {/* Contact info */}
-              <div className="flex items-center gap-2 sm:gap-4 md:gap-6 text-white text-[11px] xs:text-xs sm:text-sm">
-                <a
-                  href="mailto:info@vardaanindustries.in"
-                  className="flex items-center gap-1 hover:text-white/80 transition-colors"
-                >
-                  <MailIcon />
-                  <span className="hidden xs:inline">info@vardaanindustries.in</span>
-                  <span className="xs:hidden">Email</span>
-                </a>
-                <a
-                  href="tel:+919971598932"
-                  className="flex items-center gap-1 hover:text-white/80 transition-colors"
-                >
-                  <PhoneIcon />
-                  <span>+91-9971598932</span>
-                </a>
-              </div>
-
-              {/* Social icons - hide on very small screens */}
-              <div className="hidden sm:flex items-center gap-1 md:gap-2">
-                {SOCIAL_LINKS.map((s) => (
-                  <a
-                    key={s.label}
-                    href={s.href}
-                    aria-label={s.label}
-                    className="text-white hover:text-white/70 transition-colors p-1 rounded"
-                  >
-                    {s.icon}
-                  </a>
-                ))}
-              </div>
-            </div>
-          </div>
-        </div>
-
+       
         {/* ── MAIN HEADER ─────────────────────────────────────────────────── */}
         <div
           className={`w-full bg-white transition-all duration-300 ${
             scrolled ? "shadow-lg" : "shadow-sm"
           } border-b border-gray-100`}
         >
-          <div className="mx-auto px-3 sm:px-6 lg:px-8">
-            <div className="flex items-center justify-between py-2 sm:py-3 md:py-4">
+          <div className="mx-auto px-1 sm:px-2 lg:px-4">
+            <div className="flex items-center justify-between py-1 sm:py-2 md:py-2">
               {/* Logo */}
-              <a href="/" className="flex items-center gap-2 sm:gap-3 group">
-                <VardaanLogo />
-{/* <span className="font-bold text-blue-600">Vardaan</span> */}
-              </a>
+              <a href="/" className="flex flex-col items-center group">
+  <VardaanLogo />
+
+  <span className=" text-center text-xs sm:text-sm font-semibold text-gray-800">
+    Vardaan Electronics Industries
+  </span>
+</a>
 
               {/* Badges (Desktop only) + Mobile menu toggle */}
               <div className="flex items-center gap-2 sm:gap-4">
