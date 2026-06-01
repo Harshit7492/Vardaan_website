@@ -108,100 +108,137 @@ const ContactRow = ({
 
 export default function VardaanFooter() {
   return (
-    <footer className="w-full font-sans">
-      {/* ── Main footer body ─────────────────────────────────────── */}
-      <div className="bg-white border-t border-gray-200">
-        <div className=" mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-10 lg:gap-20">
+   <footer className="w-full font-sans">
+  {/* Main Footer */}
+  <div className="bg-white border-t border-gray-200">
+    <div className="w-full px-4 sm:px-6 md:px-8 lg:px-12 xl:px-16 py-10 md:py-14">
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-20">
 
-            {/* ── Left: About Us ───────────────────────────────── */}
-            <div>
-              <SectionHeading>About Us</SectionHeading>
+        {/* About */}
+        <div>
+          <SectionHeading>About Us</SectionHeading>
 
-              <p className="text-sm leading-7 text-gray-600 mb-8">
-                Vardaan Electronics Industries Pvt. Ltd., is an ISO 9001 company
-                setup in 2021 for the manufacturing of IPIS, PA, PIS, infotainment
-                system and CCTV systems for Rolling stock application.
-              </p>
+          <p className="text-sm md:text-base leading-7 text-gray-600 mb-8">
+            Vardaan Electronics Industries Pvt. Ltd. is an ISO 9001 certified
+            company established in 2021 for manufacturing IPIS, PA, PIS,
+            Infotainment Systems and CCTV Systems for rolling stock
+            applications.
+          </p>
 
-              <SectionHeading>Follow Us</SectionHeading>
+          <SectionHeading>Follow Us</SectionHeading>
 
-              <div className="flex items-center gap-3 flex-wrap">
-                {SOCIAL_LINKS.map((s) => (
-                  <a
-                    key={s.label}
-                    href={s.href}
-                    aria-label={s.label}
-                    className="flex items-center justify-center w-10 h-10 rounded-full text-white transition-opacity duration-200 hover:opacity-80"
-                    style={{ backgroundColor: "#1a3a6b" }}
-                  >
-                    {s.icon}
-                  </a>
-                ))}
-              </div>
-            </div>
-
-            {/* ── Right: Contact Us ────────────────────────────── */}
-            <div>
-              <SectionHeading>Contact Us</SectionHeading>
-
-              <ContactRow icon={<MapPinIcon />} label="Address">
-                Vardaan Electronics Industries Pvt Ltd
-                <br />
-                A-184, A Block, Sector 63,
-                <br />
-                Noida, UP-201301, India
-              </ContactRow>
-
-              <ContactRow icon={<PhoneIcon />} label="Phone">
-                <a
-                  href="tel:+919971598932"
-                  className="hover:underline"
-                  style={{ color: "#374151" }}
-                >
-                  +91-9971598932
-                </a>
-              </ContactRow>
-
-              <ContactRow icon={<MailIcon />} label="Email">
-                <a
-                  href="mailto:info@vardaanindustries.in"
-                  className="hover:underline"
-                  style={{ color: "#374151" }}
-                >
-                  info@vardaanindustries.in
-                </a>
-              </ContactRow>
-
-              <ContactRow icon={<GlobeIcon />} label="Website">
-                <a
-                  href="https://www.vardaanindustries.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:underline"
-                  style={{ color: "#374151" }}
-                >
-                  www.vardaanindustries.com
-                </a>
-              </ContactRow>
-            </div>
+          <div className="flex flex-wrap gap-3">
+            {SOCIAL_LINKS.map((social) => (
+              <a
+                key={social.label}
+                href={social.href}
+                aria-label={social.label}
+                className="w-10 h-10 rounded-full flex items-center justify-center text-white transition-all duration-300 hover:scale-105"
+                style={{ backgroundColor: "#1a3a6b" }}
+              >
+                {social.icon}
+              </a>
+            ))}
           </div>
         </div>
-      </div>
 
-      {/* ── Copyright bar ────────────────────────────────────────── */}
-      <div
-        className="w-full py-4 px-4 text-center"
-        style={{ backgroundColor: "#1a3a6b" }}
-      >
-        <p className="text-sm text-white/80">
-          © Copyright{" "}
-          <span className="font-bold text-white">
-            2024 Vardaan Industries Pvt Ltd
-          </span>
-          . All Rights Reserved
-        </p>
+        {/* Contact */}
+        <div>
+          <SectionHeading>Contact Us</SectionHeading>
+
+          <ContactRow icon={<MapPinIcon />} label="Address">
+            Vardaan Electronics Industries Pvt Ltd
+            <br />
+            A-184, A Block, Sector 63,
+            <br />
+            Noida, Uttar Pradesh - 201301, India
+          </ContactRow>
+
+          <ContactRow icon={<PhoneIcon />} label="Phone">
+            <a href="tel:+919971598932" className="hover:text-[#1a3a6b]">
+              +91 99715 98932
+            </a>
+          </ContactRow>
+
+          <ContactRow icon={<MailIcon />} label="Email">
+            <a
+              href="mailto:info@vardaanindustries.in"
+              className="hover:text-[#1a3a6b]"
+            >
+              info@vardaanindustries.in
+            </a>
+          </ContactRow>
+
+          <ContactRow icon={<GlobeIcon />} label="Website">
+            <a
+              href="https://www.vardaanindustries.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-[#1a3a6b]"
+            >
+              www.vardaanindustries.com
+            </a>
+          </ContactRow>
+        </div>
       </div>
-    </footer>
+    </div>
+  </div>
+
+ <div
+  className="w-full py-4 px-4 sm:px-6 border-t border-white/10"
+  style={{ backgroundColor: "#1a3a6b" }}
+>
+  <div className="flex flex-col md:flex-row items-center justify-between gap-4">
+    
+    {/* Footer Links */}
+    <div className="flex flex-wrap justify-center md:justify-start gap-x-6 gap-y-2 text-sm">
+      <a
+        href="/privacy-policy"
+        className="text-white/80 hover:text-white transition-colors"
+      >
+        Privacy Policy
+      </a>
+
+      <a
+        href="/terms-and-conditions"
+        className="text-white/80 hover:text-white transition-colors"
+      >
+        Terms & Conditions
+      </a>
+
+      <a
+        href="/cookies"
+        className="text-white/80 hover:text-white transition-colors"
+      >
+        Cookie Policy
+      </a>
+
+      <a
+        href="/sitemap"
+        className="text-white/80 hover:text-white transition-colors"
+      >
+        Sitemap
+      </a>
+
+      <a
+        href="/disclaimer"
+        className="text-white/80 hover:text-white transition-colors"
+      >
+        Disclaimer
+      </a>
+    </div>
+
+    {/* Copyright */}
+    <p className="text-xs sm:text-sm text-center md:text-right text-white/80">
+      © {new Date().getFullYear()}
+      <span className="font-semibold text-white">
+        {" "}
+        Vardaan Electronics Industries Pvt. Ltd.
+      </span>
+      . All Rights Reserved.
+    </p>
+  </div>
+</div>
+</footer>
   );
 }

@@ -88,9 +88,9 @@ const IsoBadge = () => (
 
 const MakeInIndiaBadge = () => (
   <img
-    src="/resources/header_images/make_in_india.PNG"
+    src="/resources/header_images/makeinIndia.webp"
     alt="Make in India"
-    className="h-8 sm:h-10 md:h-12 w-auto object-contain flex-shrink-0"
+    className="h-16 sm:h-18 md:h-20 w-auto object-contain flex-shrink-0"
   />
 );
 
