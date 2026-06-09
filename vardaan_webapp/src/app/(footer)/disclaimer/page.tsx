@@ -9,7 +9,7 @@ const DISCLAIMER_SECTIONS = [
     title: "General Information",
     lead: "For informational purposes only.",
     content: [
-      "The information provided on the website of Vardaan Electronics Industries Pvt. Ltd. is for general informational purposes only. While we strive to keep the information up to date and accurate, we make no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability, or availability of the information contained on this website.",
+      "The information provided on the website of Vardaan Industries Pvt. Ltd. is for general informational purposes only. While we strive to keep the information up to date and accurate, we make no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability, or availability of the information contained on this website.",
       "Any reliance you place on such information is strictly at your own risk. We reserve the right to modify, update, or remove content without prior notice.",
     ],
   },
@@ -42,7 +42,7 @@ const DISCLAIMER_SECTIONS = [
     lead: "We don't control external sites.",
     content: [
       "Our website may contain links to third-party websites, reference materials, or resources. These are provided for convenience only and do not constitute endorsement.",
-      "Vardaan Electronics Industries Pvt. Ltd. has no control over the content, accuracy, or availability of third-party sites and assumes no responsibility for any loss or damage arising from their use.",
+      "Vardaan Industries Pvt. Ltd. has no control over the content, accuracy, or availability of third-party sites and assumes no responsibility for any loss or damage arising from their use.",
     ],
   },
   {
@@ -50,7 +50,7 @@ const DISCLAIMER_SECTIONS = [
     title: "Limitation of Liability",
     lead: "Use at your own risk.",
     content: [
-      "To the fullest extent permitted by law, Vardaan Electronics Industries Pvt. Ltd. disclaims all liability for any direct, indirect, incidental, consequential, or punitive damages arising from:",
+      "To the fullest extent permitted by law, Vardaan Industries Pvt. Ltd. disclaims all liability for any direct, indirect, incidental, consequential, or punitive damages arising from:",
     ],
     items: [
       "Use or inability to use this website",
@@ -249,7 +249,7 @@ export default function Disclaimer() {
             className="text-[11px] font-bold tracking-[0.25em] uppercase mb-3"
             style={{ color: "#00b0b9" }}
           >
-            Legal Notice · Vardaan Electronics Industries Pvt. Ltd.
+            Legal Notice · Vardaan Industries Pvt. Ltd.
           </p>
           <h1
             className="text-white text-4xl sm:text-5xl md:text-6xl leading-[1.1]"
@@ -334,7 +334,7 @@ export default function Disclaimer() {
             >
               Please read this disclaimer carefully before using the website of{" "}
               <strong className="text-[#1a3a6b] font-semibold">
-                Vardaan Electronics Industries Pvt. Ltd.
+                Vardaan Industries Pvt. Ltd.
               </strong>{" "}
               By accessing or using any part of this website, you acknowledge and agree to the terms of this disclaimer. If you do not agree, please discontinue use immediately.
             </p>

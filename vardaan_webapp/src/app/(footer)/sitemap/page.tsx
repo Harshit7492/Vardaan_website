@@ -198,7 +198,7 @@ export default function Sitemap() {
             className="text-[11px] font-bold tracking-[0.25em] uppercase mb-3"
             style={{ color: "#00b0b9" }}
           >
-            Navigation · Vardaan Electronics Industries Pvt. Ltd.
+            Navigation · Vardaan Industries Pvt. Ltd.
           </p>
           <h1
             className="text-white text-4xl sm:text-5xl md:text-6xl leading-[1.1]"
@@ -226,7 +226,7 @@ export default function Sitemap() {
           >
             Welcome to the sitemap of{" "}
             <strong className="text-[#1a3a6b] font-semibold">
-              Vardaan Electronics Industries Pvt. Ltd.
+              Vardaan Industries Pvt. Ltd.
             </strong>{" "}
             Use this page to quickly navigate to any section of our website. All major pages and resources are organized by category for your convenience.
           </p>
@@ -310,7 +310,7 @@ export default function Sitemap() {
         style={{ background: "#ffffff" }}
       >
         <p className="text-xs text-slate-400">
-          © {new Date().getFullYear()} Vardaan Electronics Industries Pvt. Ltd. · All rights reserved.
+          © {new Date().getFullYear()} Vardaan Industries Pvt. Ltd. · All rights reserved.
         </p>
         <div className="flex gap-6">
           <Link href="/terms" className="text-xs text-slate-400 hover:text-[#00b0b9] transition-colors">

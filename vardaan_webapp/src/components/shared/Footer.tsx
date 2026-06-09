@@ -119,7 +119,7 @@ export default function VardaanFooter() {
           <SectionHeading>About Us</SectionHeading>
 
           <p className="text-sm md:text-base leading-7 text-gray-600 mb-8">
-            Vardaan Electronics Industries Pvt. Ltd. is an ISO 9001 certified
+            Vardaan Industries Pvt. Ltd. is an ISO 9001 certified
             company established in 2021 for manufacturing IPIS, PA, PIS,
             Infotainment Systems and CCTV Systems for rolling stock
             applications.
@@ -147,7 +147,7 @@ export default function VardaanFooter() {
           <SectionHeading>Contact Us</SectionHeading>
 
           <ContactRow icon={<MapPinIcon />} label="Address">
-            Vardaan Electronics Industries Pvt Ltd
+            Vardaan Industries Pvt Ltd
             <br />
             A-184, A Block, Sector 63,
             <br />
@@ -234,7 +234,7 @@ export default function VardaanFooter() {
       © {new Date().getFullYear()}
       <span className="font-semibold text-white">
         {" "}
-        Vardaan Electronics Industries Pvt. Ltd.
+        Vardaan Industries Pvt. Ltd.
       </span>
       . All Rights Reserved.
     </p>

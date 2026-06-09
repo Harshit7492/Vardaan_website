@@ -168,7 +168,7 @@ export default function ContactUsPage() {
       <div>
         <h4 className="font-bold text-[#212261] mb-1">Visit Us</h4>
         <p className="text-sm text-gray-600 leading-relaxed">
-          Vardaan Electronics Industries Pvt. Ltd.
+          Vardaan Industries Pvt. Ltd.
           <br />
           A-184, Sector 63, Noida,
           <br />

@@ -18,7 +18,7 @@ const COOKIE_SECTIONS = [
     title: "How We Use Cookies",
     lead: "To serve you better.",
     content: [
-      "Vardaan Electronics Industries Pvt. Ltd. uses cookies for several important purposes:",
+      "Vardaan Industries Pvt. Ltd. uses cookies for several important purposes:",
     ],
     items: [
       "Essential cookies that keep the website functioning properly",
@@ -94,7 +94,7 @@ const COOKIE_SECTIONS = [
     contactInfo: {
       email: "privacy@vardaan-electronics.com",
       phone: "+91-120-1234567",
-      address: "Vardaan Electronics Industries Pvt. Ltd., Noida, Uttar Pradesh, India",
+      address: "Vardaan Industries Pvt. Ltd., Noida, Uttar Pradesh, India",
     },
   },
 ];
@@ -275,7 +275,7 @@ export default function CookiePolicy() {
             className="text-[11px] font-bold tracking-[0.25em] uppercase mb-3"
             style={{ color: "#00b0b9" }}
           >
-            Privacy · Vardaan Electronics Industries Pvt. Ltd.
+            Privacy · Vardaan Industries Pvt. Ltd.
           </p>
           <h1
             className="text-white text-4xl sm:text-5xl md:text-6xl leading-[1.1]"
@@ -348,7 +348,7 @@ export default function CookiePolicy() {
             >
               This Cookie Policy explains how{" "}
               <strong className="text-[#1a3a6b] font-semibold">
-                Vardaan Electronics Industries Pvt. Ltd.
+                Vardaan Industries Pvt. Ltd.
               </strong>{" "}
               uses cookies and similar technologies on our website. By continuing to use our site, you consent to our use of cookies as described in this policy.
             </p>

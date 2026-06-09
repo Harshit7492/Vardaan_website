@@ -198,7 +198,7 @@ export default function CareerPage() {
       <div className="w-16 sm:w-20 h-1 bg-[#0da89e] mx-auto mb-6 sm:mb-8 rounded-full"></div>
 
       <p className="text-sm sm:text-base md:text-lg text-gray-600 leading-relaxed px-1 sm:px-6 md:px-10">
-        Vardaan Electronics Industries Pvt. Ltd. is continually looking for
+        Vardaan Industries Pvt. Ltd. is continually looking for
         creative, energetic, and highly analytical minds to join our R&D and
         production units in Noida. We offer a dynamic work environment where
         innovation and excellence are always encouraged, with opportunities to

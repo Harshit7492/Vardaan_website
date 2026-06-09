@@ -190,7 +190,7 @@ export default function VardaanHeader() {
             <a href="/" className="flex flex-col items-center group shrink-0">
               <VardaanLogo />
               <span className="text-sm font-semibold text-gray-800 group-hover:text-[#00b0b9] transition-colors text-center">
-                Vardaan Electronics Industries
+                Vardaan Industries
               </span>
             </a>
 

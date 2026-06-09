@@ -147,36 +147,11 @@ export default function AboutSection() {
   const [heroRef, heroInView] = useInView(0.1);
   const [statsRef, statsInView] = useInView(0.3);
   const [cardsRef, cardsInView] = useInView(0.15);
-  
-  const SLIDE_IMAGES = [
-    "/resources/home_slide/1.jpg",
-    "/resources/home_slide/2.jpg",
-    "/resources/home_slide/3.jpg",
-    "/resources/home_slide/4.jpg",
-    "/resources/home_slide/5.jpg",
-    "/resources/home_slide/6.jpg",
-  ];
 
-  const [currentSlide, setCurrentSlide] = useState(0);
-
-  useEffect(() => {
-    const timer = setInterval(() => {
-      setCurrentSlide((prev) => (prev + 1) % SLIDE_IMAGES.length);
-    }, 4500);
-    return () => clearInterval(timer);
-  }, []);
-
-  const nextSlide = () => {
-    setCurrentSlide((prev) => (prev + 1) % SLIDE_IMAGES.length);
-  };
-
-  const prevSlide = () => {
-    setCurrentSlide((prev) => (prev - 1 + SLIDE_IMAGES.length) % SLIDE_IMAGES.length);
-  };
 
   return (
     <>
-      <SliderHomePage slides={SLIDE_IMAGES} />
+      <SliderHomePage />
       
       <section className="bg-white py-10 relative overflow-hidden px-4">
         {/* Background decorative circles */}
@@ -273,7 +248,7 @@ export default function AboutSection() {
 
     {/* Description */}
     <p className="text-[14px] sm:text-[15.5px] text-gray-500 leading-relaxed mb-7 sm:mb-9">
-      Vardaan Electronics Industries Pvt. Ltd. is an ISO 9001 certified
+      Vardaan Industries Pvt. Ltd. is an ISO 9001 certified
       company established in 2021. We specialize in IPIS, PA, PIS,
       infotainment systems, and CCTV solutions for Rolling Stock applications
       — built for precision, engineered for reliability.

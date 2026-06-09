@@ -14,7 +14,7 @@ const SECTIONS = [
     title: "Acceptance of Terms",
     lead: "By visiting, you agree.",
     content: [
-      "By accessing or using the website of Vardaan Electronics Industries Pvt. Ltd., you agree to be bound by these Terms and Conditions. If you do not agree with any part of these terms, please discontinue use of this website immediately.",
+      "By accessing or using the website of Vardaan Industries Pvt. Ltd., you agree to be bound by these Terms and Conditions. If you do not agree with any part of these terms, please discontinue use of this website immediately.",
       "These Terms apply to all visitors, customers, partners, and any other party who accesses or uses our website or related services.",
     ],
   },
@@ -34,8 +34,8 @@ const SECTIONS = [
     title: "Intellectual Property",
     lead: "Our work. Our rights.",
     content: [
-      "All content on this website — including text, graphics, logos, images, product designs, and software — is the intellectual property of Vardaan Electronics Industries Pvt. Ltd. and is protected under applicable copyright and trademark laws.",
-      "No content may be reproduced, distributed, modified, or used for commercial purposes without prior written permission from Vardaan Electronics Industries Pvt. Ltd.",
+      "All content on this website — including text, graphics, logos, images, product designs, and software — is the intellectual property of Vardaan Industries Pvt. Ltd. and is protected under applicable copyright and trademark laws.",
+      "No content may be reproduced, distributed, modified, or used for commercial purposes without prior written permission from Vardaan Industries Pvt. Ltd.",
     ],
   },
   {
@@ -52,7 +52,7 @@ const SECTIONS = [
     title: "Limitation of Liability",
     lead: "We act in good faith — always.",
     content: [
-      "Vardaan Electronics Industries Pvt. Ltd. shall not be liable for any direct, indirect, incidental, or consequential damages arising from the use or inability to use this website or its content.",
+      "Vardaan Industries Pvt. Ltd. shall not be liable for any direct, indirect, incidental, or consequential damages arising from the use or inability to use this website or its content.",
       "We do not warrant that the website will be uninterrupted, error-free, or free from viruses or other harmful components. Use of this site is at your own risk.",
     ],
   },
@@ -61,7 +61,7 @@ const SECTIONS = [
     title: "Third-Party Links",
     lead: "We link out. We don't vouch.",
     content: [
-      "This website may contain links to third-party websites for your convenience and reference. Vardaan Electronics Industries Pvt. Ltd. has no control over the content, privacy practices, or availability of those external sites.",
+      "This website may contain links to third-party websites for your convenience and reference. Vardaan Industries Pvt. Ltd. has no control over the content, privacy practices, or availability of those external sites.",
       "The inclusion of any link does not imply endorsement or recommendation. We encourage users to review the terms and privacy policies of any third-party site they visit.",
     ],
   },
@@ -78,7 +78,7 @@ const SECTIONS = [
     title: "Changes to Terms",
     lead: "We'll update. You'll know.",
     content: [
-      "Vardaan Electronics Industries Pvt. Ltd. reserves the right to revise these Terms and Conditions at any time without prior notice. Updated terms will be posted on this page and will take effect immediately upon publication.",
+      "Vardaan Industries Pvt. Ltd. reserves the right to revise these Terms and Conditions at any time without prior notice. Updated terms will be posted on this page and will take effect immediately upon publication.",
       "We encourage you to review this page periodically to stay informed of any changes.",
     ],
   },
@@ -263,7 +263,7 @@ export default function TermsAndConditions() {
             className="text-[11px] font-bold tracking-[0.25em] uppercase mb-3"
             style={{ color: "#00b0b9" }}
           >
-            Legal · Vardaan Electronics Industries Pvt. Ltd.
+            Legal · Vardaan Industries Pvt. Ltd.
           </p>
           <h1
             className="text-white text-4xl sm:text-5xl md:text-6xl leading-[1.1]"
@@ -355,7 +355,7 @@ export default function TermsAndConditions() {
             >
               Please read these Terms and Conditions carefully before using the website of{" "}
               <strong className="text-[#1a3a6b] font-semibold">
-                Vardaan Electronics Industries Pvt. Ltd.
+                Vardaan Industries Pvt. Ltd.
               </strong>{" "}
               By accessing any part of this site, you confirm that you have read, understood, and agreed to be bound by these terms. These terms are subject to change, and continued use of the site constitutes acceptance of any revisions.
             </p>
@@ -374,7 +374,7 @@ export default function TermsAndConditions() {
             style={{ background: "#f8fafc" }}
           >
             <p className="text-xs text-slate-400">
-              © {new Date().getFullYear()} Vardaan Electronics Industries Pvt. Ltd. · All rights reserved.
+              © {new Date().getFullYear()} Vardaan Industries Pvt. Ltd. · All rights reserved.
             </p>
             <p className="text-xs" style={{ color: "#00b0b9" }}>
               Last reviewed: June 2025

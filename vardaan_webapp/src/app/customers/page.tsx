@@ -118,7 +118,7 @@ export default function CustomersPage() {
             <div className="w-20 h-1 bg-[#0da89e] mx-auto rounded-full"></div>
           </div>
           <p className="text-gray-600 text-lg leading-relaxed text-center">
-            At <span className="font-semibold text-[#212261]">Vardaan Electronics Industries Pvt. Ltd.</span>, we take immense pride in our 
+            At <span className="font-semibold text-[#212261]">Vardaan Industries Pvt. Ltd.</span>, we take immense pride in our 
             enduring partnerships with the premier production units of Indian Railways. Our 
             advanced systems are actively deployed across hundreds of passenger trains, 
             suburban networks, and railway stations nationwide — ensuring clear communication, 

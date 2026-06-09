@@ -35,7 +35,7 @@ const SECTIONS = [
     title: "Information Security",
     lead: "Your data is handled with care.",
     content: [
-      "Vardaan Electronics Industries Pvt. Ltd. applies appropriate technical and organizational safeguards to protect your information from unauthorized access, misuse, modification, or disclosure.",
+      "Vardaan Industries Pvt. Ltd. applies appropriate technical and organizational safeguards to protect your information from unauthorized access, misuse, modification, or disclosure.",
       "While we take every reasonable precaution, no method of electronic transmission or storage is entirely infallible.",
     ],
   },
@@ -76,7 +76,7 @@ const SECTIONS = [
     title: "Policy Updates",
     lead: "We'll keep you informed.",
     content: [
-      "Vardaan Electronics Industries Pvt. Ltd. reserves the right to update this Privacy Policy at any time. Any changes will be reflected on this page and take effect immediately upon publication.",
+      "Vardaan Industries Pvt. Ltd. reserves the right to update this Privacy Policy at any time. Any changes will be reflected on this page and take effect immediately upon publication.",
     ],
   },
 ];
@@ -258,7 +258,7 @@ export default function PrivacyPolicy() {
             className="text-[11px] font-bold tracking-[0.25em] uppercase mb-3"
             style={{ color: "#00b0b9" }}
           >
-            Legal · Vardaan Electronics Industries Pvt. Ltd.
+            Legal · Vardaan Industries Pvt. Ltd.
           </p>
           <h1
             className="text-white text-4xl sm:text-5xl md:text-6xl leading-[1.1]"
@@ -351,7 +351,7 @@ export default function PrivacyPolicy() {
             >
               At{" "}
               <strong className="text-[#1a3a6b] font-semibold">
-                Vardaan Electronics Industries Pvt. Ltd.
+                Vardaan Industries Pvt. Ltd.
               </strong>
               , we are committed to protecting the privacy and security of our
               website visitors, customers, business partners, and job applicants.
@@ -373,7 +373,7 @@ export default function PrivacyPolicy() {
             style={{ background: "#f8fafc" }}
           >
             <p className="text-xs text-slate-400">
-              © {new Date().getFullYear()} Vardaan Electronics Industries Pvt. Ltd. · All rights reserved.
+              © {new Date().getFullYear()} Vardaan Industries Pvt. Ltd. · All rights reserved.
             </p>
             <p className="text-xs" style={{ color: "#00b0b9" }}>
               Last reviewed: June 2025
