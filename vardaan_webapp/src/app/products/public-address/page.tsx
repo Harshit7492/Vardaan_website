@@ -140,7 +140,7 @@ export default function PublicAddressPage() {
 
             {/* Right Content - Technical Metrics Grid */}
             <div className="lg:col-span-5 grid grid-cols-2 gap-4">
-              {[
+              {/* {[
                 { label: "Speech Intelligibility", val: "STI > 0.65", icon: <Volume2 className="w-5 h-5 text-[#0da89e]" /> },
                 { label: "Railway Certified", val: "EN 50155", icon: <Cpu className="w-5 h-5 text-[#0da89e]" /> },
                 { label: "Safety Integrity Level", val: "SIL 2 Rated", icon: <ShieldAlert className="w-5 h-5 text-[#0da89e]" /> },
@@ -153,7 +153,7 @@ export default function PublicAddressPage() {
                   <div className="text-xl sm:text-2xl font-black text-[#1a1e24] tracking-tight">{metric.val}</div>
                   <div className="text-xs sm:text-sm text-gray-500 mt-1 font-medium">{metric.label}</div>
                 </div>
-              ))}
+              ))} */}
             </div>
 
           </div>
@@ -184,7 +184,7 @@ export default function PublicAddressPage() {
                 Equipment Classifications
               </span>
               <h2 className="text-2xl sm:text-4xl font-extrabold text-[#1a1e24] tracking-tight leading-tight">
-                Public Address & Voice Alarm System
+                Public Address System
               </h2>
               <div className="bg-white border border-[#e5e0d3] rounded-xl p-5 shadow-sm">
                 <p className="text-gray-600 text-sm sm:text-base leading-relaxed">

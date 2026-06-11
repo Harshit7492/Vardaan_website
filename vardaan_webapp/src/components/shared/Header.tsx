@@ -105,7 +105,7 @@ const NAV_ITEMS: NavItem[] = [
       // { label: "CCTV", href: "/products/cctv" },
       // { label: "Information On Board (IOB)", href: "/products/iob" },
       { label: "Intelligent Passenger Information System (IPIS)", href: "/products/integrated-passenger-information-system" },
-      { label: "Emergency Communication System", href: "/products/emergency-communication-system" },
+      { label: "Emergency Talk Back System", href: "/products/emergency-communication-system" },
     ],
   },
   { label: "Customers", href: "/customers" },
