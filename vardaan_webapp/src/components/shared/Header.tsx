@@ -21,7 +21,7 @@ const CloseIcon = () => (
     <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
   </svg>
 );
- const MailIcon = () => (
+const MailIcon = () => (
   <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
     <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z" />
     <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z" />
@@ -72,13 +72,9 @@ const GoogleIcon = () => (
 // ─── ISO & Make-in-India badges (Desktop only) ──────────────────────────────
 
 
-const VardaanLogo = () => (
-  <img
-    src="/resources/header_images/logo1.png"
-    alt="Vardaan Logo"
-    className="h-12 sm:h-14 md:h-16 w-auto object-contain flex-shrink-0"
-  />
-);
+// const VardaanLogo = () => (
+
+// );
 
 const IsoBadge = () => (
   <img
@@ -178,18 +174,21 @@ export default function VardaanHeader() {
   return (
     <>
       <header
-        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-          scrolled
-            ? "bg-white/95 backdrop-blur-md shadow-lg border-b border-gray-100"
-            : "bg-white shadow-sm border-b border-gray-100"
-        }`}
+        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled
+          ? "bg-white/95 backdrop-blur-md shadow-lg border-b border-gray-100"
+          : "bg-white shadow-sm border-b border-gray-100"
+          }`}
       >
-        <div className="mx-auto px-4 sm:px-6 lg:px-8 py-2">
+        <div className="mx-auto px-4 sm:px-6 lg:px-8 ">
           <div className="flex items-center justify-between h-20 md:h-18">
             {/* Logo */}
             <a href="/" className="flex flex-col items-center group shrink-0">
-              <VardaanLogo />
-              <span className="text-sm font-semibold text-gray-800 group-hover:text-[#00b0b9] transition-colors text-center">
+              <img
+                src="/logo1.png"
+                alt="Vardaan Logo"
+                className=" h-10 sm:h-12 md:h-14 w-auto object-contain flex-shrink-0"
+              />
+              <span className="text-sm sm:text-base md:text-lg lg:text-xl font-semibold text-gray-800 group-hover:text-[#00b0b9] transition-colors text-center leading-none -mt-2 sm:-mt-3 md:-mt-4">
                 Vardaan Industries
               </span>
             </a>
@@ -252,22 +251,23 @@ export default function VardaanHeader() {
       <>
         {/* Overlay */}
         <div
-          className={`fixed inset-0 bg-black/60 z-[60] transition-all duration-300 md:hidden ${
-            mobileOpen ? "opacity-100 visible" : "opacity-0 invisible"
-          }`}
+          className={`fixed inset-0 bg-black/60 z-[60] transition-all duration-300 md:hidden ${mobileOpen ? "opacity-100 visible" : "opacity-0 invisible"
+            }`}
           onClick={closeMobileMenu}
         />
 
         {/* Sidebar */}
         <div
-          className={`fixed top-0 left-0 bottom-0 w-[300px] bg-[#1a3a6b] z-[70] shadow-2xl transform transition-transform duration-300 ease-out md:hidden flex flex-col ${
-            mobileOpen ? "translate-x-0" : "-translate-x-full"
-          }`}
+          className={`fixed top-0 left-0 bottom-0 w-[300px] bg-[#1a3a6b] z-[70] shadow-2xl transform transition-transform duration-300 ease-out md:hidden flex flex-col ${mobileOpen ? "translate-x-0" : "-translate-x-full"
+            }`}
         >
           {/* Sidebar Header */}
-          <div className="flex items-center justify-between p-5 border-b border-white/20">
-            <VardaanLogo />
-            <button
+          <div className="flex items-center justify-between p-3 border-b border-white/20">
+            <img
+              src="/logo.png"
+              alt="Vardaan Logo"
+              className=" h-10 sm:h-12 md:h-14 w-auto object-contain flex-shrink-0"
+            />            <button
               onClick={closeMobileMenu}
               className="p-2 rounded-lg text-white/80 hover:text-white hover:bg-white/10 transition-all duration-200"
             >
@@ -276,14 +276,14 @@ export default function VardaanHeader() {
           </div>
 
           {/* Navigation Links */}
-          <div className="flex-1 overflow-y-auto py-4">
+          <div className="flex-1 overflow-y-auto py-2">
             <ul>
               {NAV_ITEMS.map((item) => (
                 <li key={item.label} className="border-b border-white/10">
                   <div className="flex items-center justify-between">
                     <a
                       href={item.href}
-                      className="flex-1 px-6 py-4 text-base font-medium text-white/90 hover:text-white hover:bg-white/10 transition-colors"
+                      className="flex-1 px-5 py-3 text-base font-medium text-white/90 hover:text-white hover:bg-white/10 transition-colors"
                       onClick={() => !item.dropdown && closeMobileMenu()}
                     >
                       {item.label}
@@ -326,7 +326,7 @@ export default function VardaanHeader() {
           <div className="p-5 border-t border-white/20">
             <p className="text-white/60 text-xs mb-4 text-center">Follow Us</p>
             <div className="flex items-center justify-center gap-5">
-              {SOCIAL_LINKS.map((s:any, index) => (
+              {SOCIAL_LINKS.map((s: any, index) => (
                 <a
                   key={s.label}
                   href={s.href}
