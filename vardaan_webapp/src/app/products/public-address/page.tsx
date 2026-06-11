@@ -168,7 +168,7 @@ export default function PublicAddressPage() {
             {/* Left Image Component */}
             <div className="lg:col-span-6 bg-white  border border-[#e5e0d3] shadow-md relative group overflow-hidden aspect-video lg:aspect-square flex items-center justify-center">
               <img
-                src="/resources/pa/publicAddress.png"
+                src="/resources/pa/pas.png"
                 alt="Vardaan Industries Public Address Unit"
                 className="object-cover w-full h-full  mix-blend-multiply opacity-90 transition-transform duration-500 group-hover:scale-[1.01]"
               />
