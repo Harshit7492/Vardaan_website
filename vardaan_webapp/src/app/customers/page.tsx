@@ -401,29 +401,46 @@ export default function CustomersSection() {
       `}</style>
 
       {/* ── Hero Section ────────────────────────────────────────────────── */}
-      <section className="relative bg-gradient-to-br from-[#212261] via-[#212261] to-[#0da89e] text-white py-16 sm:py-20 md:py-24 lg:py-32 overflow-hidden">
-        <div className="absolute inset-0 bg-black/20" />
-        <div className="relative mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <div className="transition-all duration-1000 transform">
-            <span className="inline-block px-3 sm:px-4 py-1.5 bg-white/10 backdrop-blur-sm rounded-full text-xs sm:text-sm font-medium mb-5 sm:mb-6 tracking-wide">
-              Trusted by Industry Leaders
+    <section className="relative bg-[#faf9f6] pt-24 pb-20 overflow-hidden px-4 sm:px-6 lg:px-8 antialiased border-b border-[#e5e0d3]">
+      {/* Structural Engineering Blueprint Lines */}
+      <div 
+        className="absolute inset-0 opacity-[0.035] pointer-events-none" 
+        style={{ 
+          backgroundImage: "linear-gradient(#1a1e24 1px, transparent 1px), linear-gradient(90deg, #1a1e24 1px, transparent 1px)", 
+          backgroundSize: "40px 40px" 
+        }} 
+      />
+
+      {/* Subtle Structural Ambient Lighting Filter */}
+      <div className="absolute top-0 left-0 w-[500px] h-[500px] bg-[#00b0b9]/3 rounded-full blur-[100px] pointer-events-none" />
+
+      <div className="relative  mx-auto">
+        <div className=" space-y-5 text-left">
+          
+          {/* Institutional Blueprint Tag */}
+          <div className="flex justify-start">
+            <span className="inline-flex items-center gap-2 px-3.5 py-1.5 bg-[#faf9f6] border border-[#e5e0d3] rounded-md text-[10px] font-bold tracking-widest uppercase text-gray-500">
+              <span className="w-1.5 h-1.5 rounded-full bg-[#00b0b9]" />
+              Strategic Deployments
             </span>
-            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-4 sm:mb-6 tracking-tight leading-tight">
-              Our Valued Customers
-            </h1>
-            <p className="text-base sm:text-lg md:text-xl text-white/80  mx-auto leading-relaxed px-2">
-              Partnering with India's premier railway manufacturing units to
-              deliver cutting-edge technology for safer, smarter journeys
-            </p>
           </div>
+
+          {/* Clean Industrial Stark Header */}
+          <h1 className="text-4xl sm:text-5xl md:text-6xl font-black text-[#1a1e24] tracking-tight leading-[1.1]">
+            Our Valued{" "}
+            <span className="text-[#00b0b9] relative inline-block">
+              Partners
+            </span>
+          </h1>
+
+          {/* Balanced B2B Narrative Copy */}
+          <p className="text-sm sm:text-base md:text-lg text-gray-500 leading-relaxed font-medium max-w-2xl">
+            Vardaan Industries collaborates directly with India’s elite railway manufacturing units and regional networks, engineering high-integrity communications infrastructure for critical transport systems.
+          </p>
+
         </div>
-        {/* Wave SVG */}
-        <div className="absolute bottom-0 left-0 right-0 leading-none">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120" fill="white" className="w-full h-auto" preserveAspectRatio="none">
-            <path d="M0,64L80,69.3C160,75,320,85,480,80C640,75,800,53,960,48C1120,43,1280,53,1360,58.7L1440,64L1440,120L1360,120C1280,120,1120,120,960,120C800,120,640,120,480,120C320,120,160,120,80,120L0,120Z" />
-          </svg>
-        </div>
-      </section>
+      </div>
+    </section>
 
       {/* ── Introduction Section ────────────────────────────────────────── */}
       <section className="py-20 bg-white">

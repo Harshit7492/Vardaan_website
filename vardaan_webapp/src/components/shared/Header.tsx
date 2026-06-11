@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState, useEffect } from "react";
@@ -65,17 +64,7 @@ const GoogleIcon = () => (
   </svg>
 );
 
-
-
-
-
 // ─── ISO & Make-in-India badges (Desktop only) ──────────────────────────────
-
-
-// const VardaanLogo = () => (
-
-// );
-
 const IsoBadge = () => (
   <img
     src="/resources/header_images/iso.jpg"
@@ -113,8 +102,10 @@ const NAV_ITEMS: NavItem[] = [
     dropdown: [
       { label: "Public Address (PA)", href: "/products/public-address" },
       { label: "Passenger Information System (PIS)", href: "/products/passenger-information-system" },
-      { label: "CCTV", href: "/products/cctv" },
-      { label: "Information On Board (IOB)", href: "/products/iob" },
+      // { label: "CCTV", href: "/products/cctv" },
+      // { label: "Information On Board (IOB)", href: "/products/iob" },
+      { label: "Intelligent Passenger Information System (IPIS)", href: "/products/integrated-passenger-information-system" },
+      { label: "Emergency Communication System", href: "/products/emergency-communication-system" },
     ],
   },
   { label: "Customers", href: "/customers" },
@@ -174,7 +165,7 @@ export default function VardaanHeader() {
   return (
     <>
       <header
-        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled
+        className={`fixed top-0 left-0 right-0 z-50 font-sans antialiased transition-all duration-300 ${scrolled
           ? "bg-white/95 backdrop-blur-md shadow-lg border-b border-gray-100"
           : "bg-white shadow-sm border-b border-gray-100"
           }`}
@@ -188,7 +179,7 @@ export default function VardaanHeader() {
                 alt="Vardaan Logo"
                 className=" h-10 sm:h-12 md:h-14 w-auto object-contain flex-shrink-0"
               />
-              <span className="text-sm sm:text-base md:text-lg lg:text-xl font-semibold text-gray-800 group-hover:text-[#00b0b9] transition-colors text-center leading-none -mt-2 sm:-mt-3 md:-mt-4">
+              <span className="text-sm sm:text-base md:text-base lg:text-lg font-bold text-slate-800 tracking-wide uppercase group-hover:text-[#00b0b9] transition-colors text-center leading-none -mt-2 sm:-mt-3 md:-mt-4">
                 Vardaan Industries
               </span>
             </a>
@@ -204,7 +195,7 @@ export default function VardaanHeader() {
                 >
                   <a
                     href={item.href}
-                    className="text-sm font-medium text-gray-700 hover:text-[#00b0b9] transition-colors relative py-2 flex items-center"
+                    className="text-[13px] font-semibold uppercase tracking-wider text-slate-600 hover:text-[#00b0b9] transition-colors relative py-2 flex items-center"
                   >
                     {item.label}
                     {item.dropdown && <ChevronDownIcon />}
@@ -213,12 +204,12 @@ export default function VardaanHeader() {
 
                   {/* Desktop Dropdown */}
                   {item.dropdown && openDropdown === item.label && (
-                    <div className="absolute left-0  w-56 bg-white rounded-xl shadow-xl border border-gray-100 py-2 z-50">
+                    <div className="absolute left-0  w-60 bg-white rounded-xl shadow-xl border border-gray-100 py-2 z-50">
                       {item.dropdown.map((sub) => (
                         <a
                           key={sub.label}
                           href={sub.href}
-                          className="block px-6 py-3 text-sm text-gray-700 hover:bg-gray-50 hover:text-[#00b0b9] transition-colors"
+                          className="block px-6 py-3 text-[13px] font-medium tracking-wide text-slate-600 hover:bg-slate-50 hover:text-[#00b0b9] transition-colors"
                         >
                           {sub.label}
                         </a>
@@ -258,7 +249,7 @@ export default function VardaanHeader() {
 
         {/* Sidebar */}
         <div
-          className={`fixed top-0 left-0 bottom-0 w-[300px] bg-[#1a3a6b] z-[70] shadow-2xl transform transition-transform duration-300 ease-out md:hidden flex flex-col ${mobileOpen ? "translate-x-0" : "-translate-x-full"
+          className={`fixed top-0 left-0 bottom-0 w-[300px] bg-[#1a3a6b] font-sans antialiased z-[70] shadow-2xl transform transition-transform duration-300 ease-out md:hidden flex flex-col ${mobileOpen ? "translate-x-0" : "-translate-x-full"
             }`}
         >
           {/* Sidebar Header */}
@@ -283,7 +274,7 @@ export default function VardaanHeader() {
                   <div className="flex items-center justify-between">
                     <a
                       href={item.href}
-                      className="flex-1 px-5 py-3 text-base font-medium text-white/90 hover:text-white hover:bg-white/10 transition-colors"
+                      className="flex-1 px-5 py-3.5 text-sm font-semibold tracking-wide uppercase text-white/90 hover:text-white hover:bg-white/10 transition-colors"
                       onClick={() => !item.dropdown && closeMobileMenu()}
                     >
                       {item.label}
@@ -309,7 +300,7 @@ export default function VardaanHeader() {
                         <a
                           key={sub.label}
                           href={sub.href}
-                          className="block px-10 py-3.5 text-sm text-white/75 hover:text-white hover:bg-white/10 border-t border-white/10 transition-colors"
+                          className="block px-10 py-3.5 text-xs font-medium tracking-wide uppercase text-white/75 hover:text-white hover:bg-white/10 border-t border-white/10 transition-colors"
                           onClick={closeMobileMenu}
                         >
                           {sub.label}
@@ -324,7 +315,7 @@ export default function VardaanHeader() {
 
           {/* Social Links */}
           <div className="p-5 border-t border-white/20">
-            <p className="text-white/60 text-xs mb-4 text-center">Follow Us</p>
+            <p className="text-white/60 text-[11px] font-semibold tracking-wider uppercase mb-4 text-center">Follow Us</p>
             <div className="flex items-center justify-center gap-5">
               {SOCIAL_LINKS.map((s: any, index) => (
                 <a

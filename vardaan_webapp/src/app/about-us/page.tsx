@@ -11,6 +11,8 @@ import {
   Train,
   Zap,
 } from "lucide-react";
+import Link from "next/link";
+import { button } from "framer-motion/m";
 
 const benefits = [
   {
@@ -55,33 +57,55 @@ export default function AboutUsPage() {
   return (
     <div className="min-h-screen bg-white">
       {/* Full-Screen Hero */}
-      <section className="relative h-screen flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-br from-[#0f2a4e] via-[#1a3a6b] to-[#0f2a4e]" />
+      <section className="relative h-screen flex items-center overflow-hidden">
+        {/* Railway Background */}
+        <div className="absolute inset-0">
+          <img
+            src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?q=80&w=2070&auto=format&fit=crop"
+            alt="Indian Railway"
+            className="w-full h-full object-cover"
+          />
 
-        <img
-          src="https://images.unsplash.com/photo-1586528116311-ad8dd3c83137?q=80&w=2070"
-          alt="Vardaan Electronics"
-          className="absolute inset-0 w-full h-full object-cover opacity-40"
-        />
+          {/* Fade from left for content readability */}
+          <div className="absolute inset-0 bg-gradient-to-r from-black via-black/75 via-40% to-transparent" />
+        </div>
 
-        <div className="absolute inset-0 bg-black/5" />
+        {/* Content */}
+        <div
+          className={`relative z-10  mx-auto w-full px-6 md:px-12 lg:px-20 transition-all duration-1000 ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
+            }`}
+        >
+          <div className="max-w-2xl">
 
-        <div className={`relative z-10 mx-auto px-4 sm:px-6 text-center transition-all duration-1000 ${visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
-          <div className="inline-flex flex-wrap items-center justify-center gap-2 mb-6 px-4 sm:px-6 py-2 sm:py-2.5 bg-white/10 backdrop-blur-md border border-white/20 rounded-full text-xs sm:text-sm tracking-widest text-white">
-            <span>ISO 9001:2015 CERTIFIED</span>
-            <span className="hidden xs:inline-block">•</span>
-            <span>EST. 2021</span>
+
+            <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white leading-tight">
+              Engineering
+              <br />
+              Reliability
+              <br />
+              for Railways
+            </h1>
+
+            <p className="mt-6 text-lg md:text-xl text-gray-300 max-w-xl leading-relaxed">
+              Advanced railway electronics designed for safety,
+              durability, and seamless operations across India's
+              rolling stock network.
+            </p>
+
+            <div className="mt-10 flex flex-wrap gap-4">
+              <Link href="/products/public-address"  >
+              <button className="px-8 py-4 rounded-full bg-white cursor-pointer text-black font-medium hover:bg-gray-100 transition">
+                Explore Products
+              </button>
+              </Link>
+              <Link href="/contact-us"  >
+                <button className="px-8 py-4 rounded-full border cursor-pointer border-white/30 text-white hover:bg-white/10 transition">
+                  Contact Us
+                </button>
+              </Link>
+
+            </div>
           </div>
-
-          <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white tracking-tight mb-4 sm:mb-6">
-            Precision Engineered
-            <br />
-            for Indian Railways
-          </h1>
-
-          <p className="text-base sm:text-lg md:text-xl lg:text-2xl text-gray-300 max-w-3xl mx-auto leading-relaxed px-2">
-            Indigenous railway electronics engineered for safety, reliability, and operational excellence across India's rolling stock network.
-          </p>
         </div>
       </section>
 
@@ -206,7 +230,7 @@ export default function AboutUsPage() {
         </div>
       </section>
 
-      
+
       {/* Expertise Section */}
       <section id="expertise" className=" bg-white">
         <div className="mx-auto px-4 sm:px-6 lg:px-12">
@@ -404,6 +428,74 @@ export default function AboutUsPage() {
         </div>
       </section>
 
+      {/* Centralized Software Management Platform */}
+      <section className="relative bg-[#faf9f6] py-20 sm:py-28 overflow-hidden border-t border-[#e5e0d3]">
+        {/* Subtle Architectural Grid Wire */}
+
+
+        <div className=" 3xl:max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+
+
+
+            {/* Right Column: Architectural Functional Features */}
+            <div className="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4 w-full">
+              {[
+                {
+                  title: "Master Authority Override",
+                  desc: "Grant absolute master controller authority to network administrators to push high-priority emergency broadcasts globally or to isolated target zones instantly."
+                },
+                {
+                  title: "Dynamic PIS Board Matrix",
+                  desc: "Remotely manage and update real-time passenger information displays, TFT arrays, and platform indicators via centralized scheduling engines."
+                },
+                {
+                  title: "Hardware Telemetry Sync",
+                  desc: "Live system health monitoring directly linked with our onboard processors, dropping diagnostics data straight into the operator control panel."
+                },
+                {
+                  title: "Tailored Multi-Zone Partitioning",
+                  desc: "Partition rolling stock arrays down to individual coaches or platform zones, distributing tailored information streams simultaneously without cross-talk."
+                }
+              ].map((feat, idx) => (
+                <div key={idx} className="bg-white border border-[#e5e0d3] rounded-2xl p-6 hover:border-[#0da89e]/30 hover:shadow-md transition-all duration-300 text-left flex flex-col justify-between">
+                  <div>
+                    <div className="text-xs font-bold text-[#0da89e] tracking-wider uppercase mb-2">0{idx + 1}</div>
+                    <h3 className="text-lg font-bold text-[#1a1e24] tracking-tight mb-2">{feat.title}</h3>
+                    <p className="text-xs sm:text-sm text-gray-500 font-medium leading-relaxed">{feat.desc}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+            {/* Left Column: Context & Typography */}
+
+            <div className="lg:col-span-6 space-y-6 text-left">
+              <div className="flex justify-start">
+                <span className="inline-flex items-center gap-2 px-3.5 py-1.5 bg-white border border-[#e5e0d3] rounded-md text-[10px] font-bold tracking-widest uppercase text-gray-500 shadow-sm">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#0da89e] animate-pulse" />
+                  Centralized Control • Proprietary Suite
+                </span>
+              </div>
+
+              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-[1.15] text-[#1a1e24]">
+                Unified Command Software &{" "}
+                <span className="text-[#0da89e] block lg:inline">Telemetry Control</span>
+              </h2>
+
+              <p className="text-gray-500 text-sm sm:text-base lg:text-lg font-medium leading-relaxed max-w-xl">
+                Beyond rugged hardware, we engineer tailor-made centralized management software that hands full authority back to operators. Oversee, schedule, and override live media across extensive rolling stock networks from a single dashboard.
+              </p>
+
+              <div className="pt-4 border-t border-[#e5e0d3]/60 max-w-lg">
+                <p className="text-xs text-gray-400 font-bold uppercase tracking-wider mb-3">Custom Configurations Available</p>
+                <p className="text-sm text-gray-500 leading-relaxed">
+                  Our architecture can be fully adapted to existing telemetry nodes or expanded into high-level cloud arrays, meeting precise regulatory and local network criteria.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
       {/* Values Bar */}
       <section className="bg-[#0f2a4e] py-4 sm:py-6 md:py-8 text-white">
         <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

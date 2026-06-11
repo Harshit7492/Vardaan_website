@@ -1,9 +1,9 @@
 "use client";
 
 import React, { useState, useRef } from "react";
-import { X, ZoomIn, ZoomOut, Move, ChevronLeft, ChevronRight } from "lucide-react";
+import { X, ZoomIn, ZoomOut, Move, ChevronLeft, ChevronRight, Volume2, ShieldAlert, Cpu } from "lucide-react";
 
-export default function PassengerInformationPage() {
+export default function PublicAddressPage() {
   const [selectedImage, setSelectedImage] = useState<number | null>(null);
   const [zoomLevel, setZoomLevel] = useState(1);
   const [position, setPosition] = useState({ x: 0, y: 0 });
@@ -11,56 +11,39 @@ export default function PassengerInformationPage() {
   const [dragStart, setDragStart] = useState({ x: 0, y: 0 });
   const imageContainerRef = useRef<HTMLDivElement>(null);
 
-  // Gallery images data
   const galleryImages = [
     {
       id: 1,
-      src: "/resources/product_images/1.png",
-      title: "Passenger Information Display",
-      description: "High-resolution LCD display showing real-time journey information"
+      src: "/resources/pa/Class-D_audio_amplifier.jpeg",
+      title: "Class-D Audio Power Amplifier",
+      description: "High-efficiency, shock-rated digital amplifier with built-in channel redundancy."
     },
     {
       id: 2,
-      src: "/resources/product_images/2.png",
-      title: "Communication Controller",
-      description: "Centralized media and communication management unit"
+      src: "/resources/pa/Cab_Audio.jpeg",
+      title: "Cab Audio Control Unit (HMI)",
+      description: "Driver/Guard interface featuring a ruggedized gooseneck microphone and priority toggle switches."
     },
-    {
-      id: 3,
-      src: "/resources/product_images/3.png",
-      title: "Onboard Announcement System",
-      description: "Integrated public address system for clear audio communication"
-    },
-    {
-      id: 4,
-      src: "/resources/product_images/4.png",
-      title: "Passenger Information Monitor",
-      description: "Dynamic route mapping and station information display"
-    },
-    {
-      id: 5,
-      src: "/resources/product_images/5.png",
-      title: "Emergency Communication Panel",
-      description: "Critical alert and emergency broadcast interface"
-    },
+    // {
+    //   id: 3,
+    //   src: "https://images.unsplash.com/photo-1610348725531-843dff14a9da?auto=format&fit=crop&w=800&q=80",
+    //   title: "Ambient Noise Sensor (ANS)",
+    //   description: "Intelligent microphone unit that dynamically adjusts broadcast volume based on background train noise."
+    // },
     {
       id: 6,
-      src: "/resources/product_images/6.png",
-      title: "System Integration Unit",
-      description: "Seamless integration with train management systems"
+      src: "/resources/pa/External_Trackspeaker.jpeg",
+      title: "External Trackside Speaker",
+      description: "Weatherproof (IP66) external speaker for platform announcements and warning signals."
     },
   ];
 
   const handleZoomIn = () => {
-    if (zoomLevel < 3) {
-      setZoomLevel(prev => prev + 0.25);
-    }
+    if (zoomLevel < 3) setZoomLevel(prev => prev + 0.25);
   };
 
   const handleZoomOut = () => {
-    if (zoomLevel > 0.5) {
-      setZoomLevel(prev => prev - 0.25);
-    }
+    if (zoomLevel > 0.5) setZoomLevel(prev => prev - 0.25);
   };
 
   const handleResetZoom = () => {
@@ -116,118 +99,101 @@ export default function PassengerInformationPage() {
   };
 
   return (
-    <div className="min-h-screen bg-white font-sans overflow-x-hidden">
+    <div className="min-h-screen bg-[#faf9f6] text-[#1e2229] font-sans overflow-x-hidden antialiased">
       
-      {/* Hero Section - No animations */}
-      <section className="relative bg-gradient-to-br from-[#0a1628] via-[#0f2a4e] to-[#0da89e] text-white overflow-hidden">
-        {/* Background Elements */}
-        <div className="absolute inset-0 overflow-hidden">
-          <div className="absolute top-0 left-0 w-96 h-96 bg-white/5 rounded-full blur-3xl" />
-          <div className="absolute bottom-0 right-0 w-96 h-96 bg-[#0da89e]/20 rounded-full blur-3xl" />
-          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-white/5 rounded-full blur-3xl" />
+      {/* Premium Cream Minimal Hero Section */}
+      <section className="relative min-h-[75vh] flex items-center bg-gradient-to-br from-[#fdfdfc] via-[#faf9f6] to-[#f3efe6] pt-24 pb-16 border-b border-[#e8e4d9]">
+        <div className="absolute inset-0 pointer-events-none overflow-hidden">
+          <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-[#0da89e]/5 rounded-full blur-[100px]" />
+          <div 
+          className="absolute inset-0 opacity-[0.035] pointer-events-none" 
+          style={{ 
+            backgroundImage: "linear-gradient(#1a1e24 1px, transparent 1px), linear-gradient(90deg, #1a1e24 1px, transparent 1px)", 
+            backgroundSize: "40px 40px" 
+          }} 
+        />
         </div>
 
-        {/* Dot Pattern */}
-        <div className="absolute inset-0 opacity-10" style={{
-          backgroundImage: `radial-gradient(circle at 2px 2px, white 1.5px, transparent 1.5px)`,
-          backgroundSize: '40px 40px'
-        }} />
-
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-24 lg:py-32">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div className="relative mx-auto px-4 sm:px-6 lg:px-8 w-full z-10">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
             
             {/* Left Content */}
-            <div>
-              <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-2 rounded-full mb-6">
-                <span className="w-2 h-2 bg-[#0da89e] rounded-full" />
-                <span className="text-xs font-semibold uppercase tracking-wider">
-                  Passenger Information System
+            <div className="lg:col-span-7 space-y-6 text-center lg:text-left">
+              <div className="inline-flex items-center gap-2.5 bg-[#f4f1ea] border border-[#e2ddd0] px-4 py-1.5 rounded-full shadow-sm">
+                <span className="w-2 h-2 bg-[#0da89e] rounded-full animate-pulse" />
+                <span className="text-xs font-bold uppercase tracking-widest text-gray-600">
+                  Vardaan Industries • Signaling & Sound Division
                 </span>
               </div>
               
-              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold mb-4">
-                Passenger Announcement & 
-                <span className="block bg-gradient-to-r from-[#0da89e] to-white bg-clip-text text-transparent">
-                  Information System
+              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-[1.1] text-[#1a1e24]">
+                Train Public Address &
+                <span className="block mt-2 text-[#0da89e]">
+                  Emergency Intercom
                 </span>
               </h1>
               
-              <p className="text-white/80 text-base sm:text-lg mb-8 leading-relaxed">
-                Medha's PAPIS is an integrated solution designed to enhance communication and 
-                information dissemination within railway vehicles. Combining audio announcements 
-                with visual displays for timely and accurate passenger information.
+              <p className="text-gray-600 text-base sm:text-lg max-w-xl mx-auto lg:mx-0 leading-relaxed">
+                Vardaan Industries delivers failsafe, high-intelligibility audio broadcasts across passenger trains. Built with automated route voice announcements, active ambient noise compensation, and multi-channel crew intercoms.
               </p>
             </div>
 
-            {/* Right Content - Stats Card */}
-            <div className="bg-white/10 backdrop-blur-md rounded-2xl p-6 border border-white/20">
-              <div className="grid grid-cols-2 gap-6">
-                <div className="text-center">
-                  <div className="text-3xl font-bold text-[#0da89e]">24/7</div>
-                  <div className="text-sm text-white/70">Operational Support</div>
+            {/* Right Content - Technical Metrics Grid */}
+            <div className="lg:col-span-5 grid grid-cols-2 gap-4">
+              {[
+                { label: "Speech Intelligibility", val: "STI > 0.65", icon: <Volume2 className="w-5 h-5 text-[#0da89e]" /> },
+                { label: "Railway Certified", val: "EN 50155", icon: <Cpu className="w-5 h-5 text-[#0da89e]" /> },
+                { label: "Safety Integrity Level", val: "SIL 2 Rated", icon: <ShieldAlert className="w-5 h-5 text-[#0da89e]" /> },
+                { label: "Inter-Vehicular Standard", val: "UIC 568", icon: <Volume2 className="w-5 h-5 text-[#0da89e]" /> }
+              ].map((metric, i) => (
+                <div key={i} className="bg-white border border-[#e5e0d3] rounded-2xl p-5 hover:border-[#0da89e]/40 transition-all shadow-sm group">
+                  <div className="bg-[#faf9f6] w-10 h-10 rounded-xl flex items-center justify-center border border-[#e8e4d9] mb-4 group-hover:bg-[#0da89e]/10 transition-all">
+                    {metric.icon}
+                  </div>
+                  <div className="text-xl sm:text-2xl font-black text-[#1a1e24] tracking-tight">{metric.val}</div>
+                  <div className="text-xs sm:text-sm text-gray-500 mt-1 font-medium">{metric.label}</div>
                 </div>
-                <div className="text-center">
-                  <div className="text-3xl font-bold text-[#0da89e]">RDSO</div>
-                  <div className="text-sm text-white/70">Approved</div>
-                </div>
-                <div className="text-center">
-                  <div className="text-3xl font-bold text-[#0da89e]">500+</div>
-                  <div className="text-sm text-white/70">Installations</div>
-                </div>
-                <div className="text-center">
-                  <div className="text-3xl font-bold text-[#0da89e]">ISO</div>
-                  <div className="text-sm text-white/70">9001:2015</div>
-                </div>
-              </div>
+              ))}
             </div>
-          </div>
-        </div>
 
-        {/* Wave Separator */}
-        <div className="absolute bottom-0 left-0 right-0">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120" fill="white" className="w-full">
-            <path d="M0,64L80,69.3C160,75,320,85,480,80C640,75,800,53,960,48C1120,43,1280,53,1360,58.7L1440,64L1440,120L1360,120C1280,120,1120,120,960,120C800,120,640,120,480,120C320,120,160,120,80,120L0,120Z"/>
-          </svg>
+          </div>
         </div>
       </section>
 
-      {/* Product Info Section */}
-      <section className="bg-[#f5f5f5] py-12 lg:py-20">
-        <div className="max-w-[1800px] mx-auto px-4 md:px-8 lg:px-14">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24 items-center">
+      {/* Flagship Showpiece Section */}
+      <section className="bg-[#f4f1ea] py-16 lg:py-24 border-b border-[#e2ddd0]">
+        <div className=" mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
 
-            {/* Left Side Image */}
-            <div className="bg-[#dcdcdc] flex items-center justify-center min-h-[300px] md:min-h-[450px] lg:min-h-[550px] rounded-2xl">
-              <div className="relative w-full h-[250px] sm:h-[320px] md:h-[400px]">
-                <img
-                  src="/resources/product_images/1.png"
-                  alt="Passenger Information System"
-                  className="object-contain w-full h-full"
-                />
-              </div>
+            {/* Left Image Component */}
+            <div className="lg:col-span-6 bg-white  border border-[#e5e0d3] shadow-md relative group overflow-hidden aspect-video lg:aspect-square flex items-center justify-center">
+              <img
+                src="/resources/pa/publicAddress.png"
+                alt="Vardaan Industries Public Address Unit"
+                className="object-cover w-full h-full  mix-blend-multiply opacity-90 transition-transform duration-500 group-hover:scale-[1.01]"
+              />
+              <span className="absolute bottom-4 left-4 bg-white/90 backdrop-blur-sm text-[#0da89e] text-[10px] font-mono tracking-widest uppercase border border-[#e5e0d3] px-3 py-1.5 rounded-md">
+                Flagship Sub-Assembly
+              </span>
             </div>
 
-            {/* Right Side Content */}
-            <div className="flex flex-col justify-center">
-
-              {/* Teal Line (instead of red) */}
-              <div className="w-24 h-[5px] bg-[#0da89e] mb-8"></div>
-
-              {/* Heading */}
-              <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-[#111111] leading-tight">
-                Passenger Information System
-              </h1>
-
-              {/* Categories */}
-              <div className="mt-8">
-                <p className="text-lg md:text-xl text-gray-600 leading-relaxed">
-                  <span className="font-bold text-[#111111]">
+            {/* Right Information Pack */}
+            <div className="lg:col-span-6 space-y-6">
+              <div className="w-12 h-1 bg-[#0da89e] rounded-full" />
+              <span className="text-xs font-bold uppercase tracking-widest text-[#0da89e] block">
+                Equipment Classifications
+              </span>
+              <h2 className="text-2xl sm:text-4xl font-extrabold text-[#1a1e24] tracking-tight leading-tight">
+                Public Address & Voice Alarm System
+              </h2>
+              <div className="bg-white border border-[#e5e0d3] rounded-xl p-5 shadow-sm">
+                <p className="text-gray-600 text-sm sm:text-base leading-relaxed">
+                  <strong className="text-[#1a1e24] font-bold block mb-1">
                     Categories:
-                  </span>{" "}
-                  Onboard Electronics, Passenger Information System
+                  </strong>
+                  Onboard Audio Acoustics, Safety Critical Intercoms, Rolling Stock Systems.
                 </p>
               </div>
-
             </div>
 
           </div>
@@ -235,167 +201,175 @@ export default function PassengerInformationPage() {
       </section>
 
       {/* Description Section */}
-      <section className="bg-[#f5f5f5] py-12 lg:py-16">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          {/* Description Heading */}
-          <div className="mb-10">
-            <h2 className="text-2xl md:text-3xl font-semibold text-gray-900">
-              Description
+      <section className="bg-[#faf9f6] py-16 lg:py-24">
+        <div className=" mx-auto px-4 sm:px-6 lg:px-8">
+          
+          <div className="mb-10 text-center sm:text-left">
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-[#1a1e24] tracking-tight">
+              Functional Description
             </h2>
+            <div className="mt-3 h-1 w-16 bg-[#0da89e] rounded-full mx-auto sm:mx-0" />
+          </div>
 
-            {/* Divider */}
-            <div className="mt-8 relative border-b border-gray-300">
-              <div className="absolute left-0 -bottom-[1px] h-[8px] w-28 bg-[#0da89e]"></div>
+          <div className="prose max-w-none mb-16">
+            <p className="text-gray-600 text-base sm:text-lg leading-relaxed">
+              Vardaan Industries' railway-grade Public Address (PA) System delivers robust acoustic performance under harsh operational environments. The architecture separates critical audio amplification from commercial systems, ensuring continuous operations during power fluctuations or localized equipment faults. It functions as a complete backbone for automated triggering via GPS/Odometer link-ups, manual emergency line access for train crews, and bi-directional passenger safety intercoms.
+            </p>
+          </div>
+
+          <div className="border-t border-[#e5e0d3] my-12" />
+
+          {/* Capabilities */}
+          <div className="space-y-8">
+            <h3 className="text-xl sm:text-2xl font-bold text-[#1a1e24] tracking-tight text-center sm:text-left">
+              Key System Capabilities
+            </h3>
+
+            <div className="grid grid-cols-1 gap-6">
+              {[
+                {
+                  idx: "1",
+                  title: "Automatic Volume Regulation (ANS)",
+                  desc: "Integrates discrete ambient noise sensors inside and outside coaches. The central amplifier continuously tracks variable engine and rail friction sounds, auto-adjusting gain coefficients so broadcasts remain intelligible without deafening passengers."
+                },
+                {
+                  idx: "2",
+                  title: "Priority-Tiered Audio Override",
+                  desc: "Employs hardware-level routing priorities. Live emergency alerts from the Driver or Guard cabs instantly suppress routine multi-lingual stop announcements, background tunes, or advertisements."
+                },
+                {
+                  idx: "3",
+                  title: "Failsafe Inter-Vehicle Coupling (UIC 568)",
+                  desc: "Features redundant analog backup audio lines running parallel to the modern digital train communication network (TCN). This ensures safety broadcasts continue down the entire train length even if primary routers fail."
+                },
+                {
+                  idx: "4",
+                  title: "Duplex Emergency Passenger Intercoms",
+                  desc: "Linkable to PEACU modules. Implements Echo-Cancellation (AEC) technology to provide clear, full-duplex speech paths between a distressed passenger and the train cockpit."
+                }
+              ].map((item, i) => (
+                <div key={i} className="flex gap-4 sm:gap-6 items-start group bg-white border border-[#e5e0d3] p-5 rounded-2xl shadow-sm">
+                  <div className="font-mono text-sm font-bold text-[#0da89e] bg-[#0da89e]/5 border border-[#e8e4d9] rounded-xl w-8 h-8 flex items-center justify-center flex-shrink-0">
+                    {item.idx}
+                  </div>
+                  <div>
+                    <h4 className="text-base sm:text-lg font-bold text-[#1a1e24] mb-1">
+                      {item.title}
+                    </h4>
+                    <p className="text-gray-500 text-sm sm:text-base leading-relaxed">
+                      {item.desc}
+                    </p>
+                  </div>
+                </div>
+              ))}
             </div>
           </div>
 
-          {/* Description Content */}
-          <div className="mb-14">
-            <p className="text-lg md:text-[20px] leading-10 text-gray-600">
-              Medha's Passenger Announcement and Passenger Information System
-              (PAPIS) is an integrated solution designed to enhance communication
-              and information dissemination within railway vehicles. By combining
-              audio announcements with visual displays, PAPIS ensures passengers
-              receive timely and accurate information throughout their journey.
-            </p>
-          </div>
-
-          {/* Separator */}
-          <div className="border-t border-gray-200 mb-10"></div>
-
-          {/* Key Features */}
-          <div>
-            <h3 className="text-3xl font-semibold text-gray-900 mb-10">
-              Key Features
-            </h3>
-
-            <ol className="space-y-6 list-decimal pl-8">
-              <li className="text-lg md:text-[18px] leading-10 text-gray-600">
-                <span className="font-bold text-[#0da89e]">
-                  Integrated Communication Controller
-                </span>
-                <span className="text-gray-600">
-                  : The system's core is the Communication and Media Controller, which manages both audio (Public Address) and visual (Passenger Information) functions, ensuring seamless operation and coordination.
-                </span>
-              </li>
-              <li className="text-lg md:text-[18px] leading-10 text-gray-600">
-                <span className="font-bold text-[#0da89e]">
-                  Automatic and Manual Announcements
-                </span>
-                <span className="text-gray-600">
-                  : PAPIS supports both pre-recorded automatic announcements and live manual messages, facilitating routine updates and real-time communication during emergencies or special situations.
-                </span>
-              </li>
-              <li className="text-lg md:text-[18px] leading-10 text-gray-600">
-                <span className="font-bold text-[#0da89e]">
-                  Real-Time Information Updates
-                </span>
-                <span className="text-gray-600">
-                  : The system can display dynamic information such as route details, upcoming stops, and safety messages, keeping passengers informed at all times.
-                </span>
-              </li>
-              <li className="text-lg md:text-[18px] leading-10 text-gray-600">
-                <span className="font-bold text-[#0da89e]">
-                  Emergency Communication
-                </span>
-                <span className="text-gray-600">
-                  : In critical situations, PAPIS enables immediate broadcasting of emergency messages, ensuring passenger safety and compliance.
-                </span>
-              </li>
-            </ol>
-          </div>
         </div>
       </section>
 
-      {/* Image Gallery Section */}
-      <section className="bg-[#f5f5f5] py-12 lg:py-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          {/* Gallery Header */}
-          <div className="mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-              Image Gallery
+      {/* Hardware Gallery Grid Section */}
+      <section className="bg-[#f4f1ea] py-16 lg:py-24 border-t border-[#e2ddd0]">
+        <div className=" mx-auto px-4 sm:px-6 lg:px-8">
+          
+          <div className="mb-12 text-center sm:text-left">
+            <h2 className="text-2xl sm:text-4xl font-extrabold text-[#1a1e24] tracking-tight mb-3">
+              Hardware Architecture Gallery
             </h2>
-            <div className="w-24 h-[5px] bg-[#0da89e]"></div>
-            <p className="text-gray-600 mt-4 text-lg">
-              Explore our Passenger Information System components and installations
+            <div className="w-16 h-1 bg-[#0da89e] rounded-full mx-auto sm:mx-0 mb-4" />
+            <p className="text-gray-500 text-sm sm:text-base max-w-xl">
+              Examine the specialized core acoustic hardware and distributed sub-units built for high-reliability rail operations.
             </p>
           </div>
 
-          {/* Gallery Grid */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          {/* Interactive Responsive Grid */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
             {galleryImages.map((image, index) => (
               <div
                 key={image.id}
-                className="group cursor-pointer bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300"
+                className="group cursor-pointer bg-white border border-[#e5e0d3]  overflow-hidden hover:border-[#0da89e]/30 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col h-full"
                 onClick={() => openModal(index)}
               >
-                <div className="relative aspect-square overflow-hidden bg-gray-100">
+                <div className="relative  sm:aspect-square bg-[#faf9f6] border-b border-[#e8e4d9] overflow-hidden  flex items-center justify-center">
                   <img
                     src={image.src}
                     alt={image.title}
-                    className="w-full h-full object-contain p-4 group-hover:scale-105 transition-transform duration-300"
+                    className="max-w-full max-h-full object-contain filter multiply opacity-85 group-hover:opacity-100 group-hover:scale-103 transition-all duration-300"
+                    loading="lazy"
                   />
                 </div>
-                <div className="p-4">
-                  <h3 className="font-semibold text-gray-900 text-lg">{image.title}</h3>
-                  <p className="text-gray-500 text-sm mt-1">{image.description}</p>
+                <div className="p-5 flex-grow flex flex-col justify-between space-y-3">
+                  <div>
+                    <h3 className="font-extrabold text-[#1a1e24] text-lg group-hover:text-[#0da89e] transition-colors">
+                      {image.title}
+                    </h3>
+                    <p className="text-gray-500 text-sm mt-1 leading-relaxed">
+                      {image.description}
+                    </p>
+                  </div>
+                  <div className="text-[#0da89e] text-xs font-bold tracking-wider uppercase flex items-center gap-1 pt-2">
+                    View Hardware Blueprints &rarr;
+                  </div>
                 </div>
               </div>
             ))}
           </div>
+
         </div>
       </section>
 
-      {/* Lightbox Modal with Zoom */}
+      {/* Elegant Lightbox Overlay */}
       {selectedImage !== null && (
         <div 
-          className="fixed inset-0 z-50 bg-black/95 flex items-center justify-center"
+          className="fixed inset-0 z-50 bg-[#121417e6] backdrop-blur-md flex items-center justify-center p-4 transition-opacity duration-300"
           onClick={closeModal}
         >
+          {/* Top Control Bar */}
           <div 
-            className="absolute top-4 right-4 flex gap-2 z-10"
+            className="absolute top-4 right-4 flex gap-2 bg-[#1e2229]/90 border border-gray-700 p-1.5 rounded-xl z-10 shadow-xl"
             onClick={(e) => e.stopPropagation()}
           >
             <button
-              onClick={handleZoomOut}
-              className="p-2 bg-white/10 hover:bg-white/20 rounded-lg transition-colors"
+              onClick={handleZoomOriginal => handleZoomOut()}
+              className="p-2 text-gray-400 hover:text-white rounded-lg transition-colors"
               title="Zoom Out"
             >
-              <ZoomOut className="w-5 h-5 text-white" />
+              <ZoomOut className="w-5 h-5" />
             </button>
             <button
               onClick={handleZoomIn}
-              className="p-2 bg-white/10 hover:bg-white/20 rounded-lg transition-colors"
+              className="p-2 text-gray-400 hover:text-white rounded-lg transition-colors"
               title="Zoom In"
             >
-              <ZoomIn className="w-5 h-5 text-white" />
+              <ZoomIn className="w-5 h-5" />
             </button>
             <button
               onClick={handleResetZoom}
-              className="p-2 bg-white/10 hover:bg-white/20 rounded-lg transition-colors"
-              title="Reset Zoom"
+              className="p-2 text-gray-400 hover:text-white rounded-lg transition-colors"
+              title="Reset View"
             >
-              <Move className="w-5 h-5 text-white" />
+              <Move className="w-5 h-5" />
             </button>
+            <div className="w-[1px] bg-gray-700 my-1 mx-0.5" />
             <button
               onClick={closeModal}
-              className="p-2 bg-white/10 hover:bg-white/20 rounded-lg transition-colors"
+              className="p-2 text-gray-400 hover:text-rose-400 rounded-lg transition-colors"
               title="Close"
             >
-              <X className="w-5 h-5 text-white" />
+              <X className="w-5 h-5" />
             </button>
           </div>
 
-          {/* Navigation Buttons */}
+          {/* Stepper Buttons */}
           <button
             onClick={(e) => {
               e.stopPropagation();
               prevImage();
             }}
-            className={`absolute left-4 top-1/2 -translate-y-1/2 p-2 bg-white/10 hover:bg-white/20 rounded-full transition-colors z-10 ${selectedImage === 0 ? 'opacity-50 cursor-not-allowed' : ''}`}
+            className={`absolute left-4 top-1/2 -translate-y-1/2 p-3 bg-[#1e2229]/80 border border-gray-700 text-white rounded-full transition-all z-10 ${selectedImage === 0 ? 'opacity-20 cursor-not-allowed' : 'opacity-100'}`}
             disabled={selectedImage === 0}
           >
-            <ChevronLeft className="w-6 h-6 text-white" />
+            <ChevronLeft className="w-5 h-5" />
           </button>
 
           <button
@@ -403,16 +377,16 @@ export default function PassengerInformationPage() {
               e.stopPropagation();
               nextImage();
             }}
-            className={`absolute right-4 top-1/2 -translate-y-1/2 p-2 bg-white/10 hover:bg-white/20 rounded-full transition-colors z-10 ${selectedImage === galleryImages.length - 1 ? 'opacity-50 cursor-not-allowed' : ''}`}
+            className={`absolute right-4 top-1/2 -translate-y-1/2 p-3 bg-[#1e2229]/80 border border-gray-700 text-white rounded-full transition-all z-10 ${selectedImage === galleryImages.length - 1 ? 'opacity-20 cursor-not-allowed' : 'opacity-100'}`}
             disabled={selectedImage === galleryImages.length - 1}
           >
-            <ChevronRight className="w-6 h-6 text-white" />
+            <ChevronRight className="w-5 h-5" />
           </button>
 
-          {/* Image Container with Zoom and Drag */}
+          {/* Core Image Viewer */}
           <div 
             ref={imageContainerRef}
-            className="relative max-w-[90vw] max-h-[90vh] overflow-hidden cursor-grab active:cursor-grabbing"
+            className="relative max-w-full max-h-[70vh] md:max-h-[80vh] overflow-hidden select-none"
             onClick={(e) => e.stopPropagation()}
             onMouseDown={handleMouseDown}
             onMouseMove={handleMouseMove}
@@ -423,35 +397,61 @@ export default function PassengerInformationPage() {
             <img
               src={galleryImages[selectedImage].src}
               alt={galleryImages[selectedImage].title}
-              className="transition-transform duration-200"
+              className="transition-transform duration-150 ease-out mx-auto rounded-xl bg-white p-4"
               style={{
                 transform: `scale(${zoomLevel}) translate(${position.x / zoomLevel}px, ${position.y / zoomLevel}px)`,
-                maxWidth: '90vw',
-                maxHeight: '90vh',
+                maxWidth: '85vw',
+                maxHeight: '70vh',
                 objectFit: 'contain'
               }}
               draggable={false}
             />
             
-            {/* Zoom Indicator */}
             {zoomLevel !== 1 && (
-              <div className="absolute bottom-4 left-1/2 -translate-x-1/2 bg-black/50 backdrop-blur-md px-3 py-1 rounded-full text-xs text-white">
-                Zoom: {Math.round(zoomLevel * 100)}% {zoomLevel > 1 && "• Drag to move"}
+              <div className="absolute bottom-4 left-1/2 -translate-x-1/2 bg-gray-900/90 border border-gray-700 px-4 py-1.5 rounded-full text-xs text-gray-300">
+                Scale: {Math.round(zoomLevel * 100)}% • Click & Drag to Move
               </div>
             )}
           </div>
 
-          {/* Caption */}
+          {/* Lightbox Footer Caption */}
           <div 
-            className="absolute bottom-4 left-0 right-0 text-center text-white bg-black/50 backdrop-blur-md py-3 mx-auto w-fit px-6 rounded-full"
+            className="absolute bottom-6 left-4 right-4 text-center text-white bg-[#1a1e24]/95 border border-gray-800 py-4 px-6 mx-auto max-w-xl rounded-2xl shadow-2xl"
             onClick={(e) => e.stopPropagation()}
           >
-            <p className="text-sm font-medium">{galleryImages[selectedImage].title}</p>
-            <p className="text-xs text-white/70">{galleryImages[selectedImage].description}</p>
+            <p className="text-base font-bold text-[#0da89e] tracking-wide">{galleryImages[selectedImage].title}</p>
+            <p className="text-xs sm:text-sm text-gray-400 mt-1">{galleryImages[selectedImage].description}</p>
           </div>
         </div>
       )}
+{/* ─── Compliance Quality Strip ─── */}
+      <section className="py-16 bg-[#1a1e24] text-[#faf9f6]">
+        <div className=" 3xl:max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8 text-left">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            
+            <div className="lg:col-span-5 pt-4 border-t border-white/10">
+              <span className="text-[9px] font-bold tracking-widest uppercase text-[#0da89e] block mb-1.5">Quality Directives</span>
+              <h2 className="text-xl sm:text-2xl font-black tracking-tight text-[#faf9f6]">
+                Certified Rolling Stock Deployment
+              </h2>
+            </div>
+            
+            <div className="lg:col-span-7">
+              <div className="flex flex-wrap gap-2 lg:justify-start">
+                {["ISO 9001:2015", "RDSO Approved", "IRIS Certified", "Make in India", "Railway Board Compliant"].map((cert, idx) => (
+                  <span 
+                    key={idx} 
+                    className="px-3.5 py-2 border border-white/10 bg-white/[0.02] text-gray-300 text-[10px] sm:text-xs tracking-wide rounded-md font-bold uppercase transition-colors duration-200 hover:border-[#0da89e]/40 hover:bg-white/[0.04]"
+                  >
+                    {cert}
+                  </span>
+                ))}
+              </div>
+            </div>
 
+          </div>
+        </div>
+      </section>
     </div>
   );
 }
