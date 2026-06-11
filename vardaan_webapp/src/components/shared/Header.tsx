@@ -98,7 +98,7 @@ const NAV_ITEMS: NavItem[] = [
   { label: "About Us", href: "/about-us" },
   {
     label: "Product Range",
-    href: "#",
+    href: "/products/public-address",
     dropdown: [
       { label: "Public Address (PA)", href: "/products/public-address" },
       { label: "Passenger Information System (PIS)", href: "/products/passenger-information-system" },
