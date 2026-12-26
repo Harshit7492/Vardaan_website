@@ -400,7 +400,7 @@ export default function AboutUsPage() {
               <div className="space-y-4 sm:space-y-6 text-sm sm:text-lg leading-7 sm:leading-9 text-gray-600">
 
                 <p>
-                  At <span className="font-semibold text-gray-900">Vardaan Electronics</span>,
+                  At <span className="font-semibold text-gray-900">Vardaan Electronics Industries Pvt. Ltd.</span>,
                   we are committed to conducting business responsibly and
                   sustainably by integrating ethical procurement practices
                   throughout our supply chain.

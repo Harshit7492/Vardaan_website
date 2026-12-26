@@ -151,7 +151,7 @@ export default function CareerPage() {
 
       {/* Subtitle */}
       <p className="text-sm sm:text-lg md:text-xl text-white/80 mx-auto leading-relaxed px-2">
-  Build the future of railway technology with Vardaan Electronics. We are shaping
+  Build the future of railway technology with Vardaan Electronics Industries Pvt. Ltd. We are shaping
   next-generation intelligent railway systems through innovation, precision engineering,
   and advanced electronic solutions. Join us in creating safer, smarter, and more
   connected rail networks that power India’s transportation future.
@@ -192,13 +192,13 @@ export default function CareerPage() {
       </span>
 
       <h2 className="text-2xl sm:text-3xl md:text-3xl font-bold text-[#212261] mt-2 mb-4 sm:mb-6 leading-tight">
-        Why Join Vardaan?
+        Why Join Vardaan Electronics Industries Pvt. Ltd.?
       </h2>
 
       <div className="w-16 sm:w-20 h-1 bg-[#0da89e] mx-auto mb-6 sm:mb-8 rounded-full"></div>
 
       <p className="text-sm sm:text-base md:text-lg text-gray-600 leading-relaxed px-1 sm:px-6 md:px-10">
-        Vardaan Industries Pvt. Ltd. is continually looking for
+        Vardaan Electronics Industries Pvt. Ltd. is continually looking for
         creative, energetic, and highly analytical minds to join our R&D and
         production units in Noida. We offer a dynamic work environment where
         innovation and excellence are always encouraged, with opportunities to

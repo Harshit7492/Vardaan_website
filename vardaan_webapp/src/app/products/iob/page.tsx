@@ -83,7 +83,7 @@ export default function IobPage() {
               <div className="flex justify-start">
                 <span className="inline-flex items-center gap-2 px-3.5 py-1.5 bg-[#faf9f6] border border-[#e5e0d3] rounded-md text-[10px] font-bold tracking-widest uppercase text-gray-500">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#0da89e]" />
-                  Vardaan Industries • Infotainment Infrastructure
+                  Vardaan Electronics Industries Pvt. Ltd. • Infotainment Infrastructure
                 </span>
               </div>
               
@@ -131,7 +131,7 @@ export default function IobPage() {
             </div>
             <div className="lg:col-span-8 pt-2 lg:pt-4 lg:border-t lg:border-[#e5e0d3]">
               <p className="text-gray-500 text-sm sm:text-base 2xl:text-lg font-medium leading-relaxed">
-                Vardaan Industries' IOB systems bridge lineside data architectures directly to commuter smart devices. Utilizing decentralized, local high-capacity solid-state storage elements, passengers enjoy rich high-fidelity entertainment streams without continuous reliance on cellular transit arrays.
+                Vardaan Electronics Industries Pvt. Ltd.'s IOB systems bridge lineside data architectures directly to commuter smart devices. Utilizing decentralized, local high-capacity solid-state storage elements, passengers enjoy rich high-fidelity entertainment streams without continuous reliance on cellular transit arrays.
               </p>
             </div>
           </div>

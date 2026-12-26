@@ -234,7 +234,7 @@ export default function AboutSection() {
 
         {/* Clean, Balanced Corporate Description */}
         <p className="text-gray-500 text-sm sm:text-base leading-relaxed max-w-xl mx-auto lg:mx-0 font-medium">
-          Vardaan Industries Pvt. Ltd. is an ISO 9001 certified company specialized in manufacturing critical integrated communication fabrics. We engineer advanced IPIS networks, high-reliability PA setups, custom infotainment matrices, and CCTV surveillance frameworks for rigorous Rolling Stock applications.
+          Vardaan Electronics Industries Pvt. Ltd. is an ISO 9001 certified company specialized in manufacturing critical integrated communication fabrics. We engineer advanced IPIS networks, high-reliability PA setups, custom infotainment matrices, and CCTV surveillance frameworks for rigorous Rolling Stock applications.
         </p>
 
         {/* Minimal Analytics Dashboard Component Layout */}

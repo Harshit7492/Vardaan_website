@@ -176,7 +176,7 @@ export default function VardaanHeader() {
             <a href="/" className="flex flex-col items-center group shrink-0">
               <img
                 src="/logo1.png"
-                alt="Vardaan Logo"
+                alt="Vardaan Electronics Industries Pvt. Ltd. Logo"
                 className=" h-10 sm:h-12 md:h-14 w-auto object-contain flex-shrink-0"
               />
               <span className="text-sm sm:text-base md:text-base lg:text-lg font-bold text-slate-800 tracking-wide uppercase group-hover:text-[#00b0b9] transition-colors text-center leading-none -mt-2 sm:-mt-3 md:-mt-4">

@@ -143,7 +143,7 @@ export default function IPISComponent() {
               <div className="flex justify-start">
                 <span className="inline-flex items-center gap-2 px-3.5 py-1.5 bg-[#faf9f6] border border-[#e5e0d3] rounded-md text-[10px] font-bold tracking-widest uppercase text-gray-500">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#0da89e]" />
-                  Vardaan Industries • Passenger Information
+                  Vardaan Electronics Industries Pvt. Ltd. • Passenger Information
                 </span>
               </div>
               
@@ -191,7 +191,7 @@ export default function IPISComponent() {
             </div>
             <div className="lg:col-span-8 pt-2 lg:pt-4 lg:border-t lg:border-[#e5e0d3]">
               <p className="text-gray-500 text-sm sm:text-base 2xl:text-lg font-medium leading-relaxed">
-                Vardaan Industries' IPIS solution provides a robust, scalable, and highly reliable passenger guidance ecosystem. From central data processing to distributed display units, every component is engineered for continuous 24/7 operation in demanding railway environments.
+                Vardaan Electronics Industries Pvt. Ltd.'s IPIS solution provides a robust, scalable, and highly reliable passenger guidance ecosystem. From central data processing to distributed display units, every component is engineered for continuous 24/7 operation in demanding railway environments.
               </p>
             </div>
           </div>

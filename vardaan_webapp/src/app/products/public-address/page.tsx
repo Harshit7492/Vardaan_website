@@ -122,7 +122,7 @@ export default function PublicAddressPage() {
               <div className="inline-flex items-center gap-2.5 bg-[#f4f1ea] border border-[#e2ddd0] px-4 py-1.5 rounded-full shadow-sm">
                 <span className="w-2 h-2 bg-[#0da89e] rounded-full animate-pulse" />
                 <span className="text-xs font-bold uppercase tracking-widest text-gray-600">
-                  Vardaan Industries • Signaling & Sound Division
+                  Vardaan Electronics Industries Pvt. Ltd. • Signaling & Sound Division
                 </span>
               </div>
               
@@ -134,7 +134,7 @@ export default function PublicAddressPage() {
               </h1>
               
               <p className="text-gray-600 text-base sm:text-lg max-w-xl mx-auto lg:mx-0 leading-relaxed">
-                Vardaan Industries delivers failsafe, high-intelligibility audio broadcasts across passenger trains. Built with automated route voice announcements, active ambient noise compensation, and multi-channel crew intercoms.
+                Vardaan Electronics Industries Pvt. Ltd. delivers failsafe, high-intelligibility audio broadcasts across passenger trains. Built with automated route voice announcements, active ambient noise compensation, and multi-channel crew intercoms.
               </p>
             </div>
 
@@ -169,7 +169,7 @@ export default function PublicAddressPage() {
             <div className="lg:col-span-6 bg-white  border border-[#e5e0d3] shadow-md relative group overflow-hidden aspect-video lg:aspect-square flex items-center justify-center">
               <img
                 src="/resources/pa/pas.png"
-                alt="Vardaan Industries Public Address Unit"
+                alt="Vardaan Electronics Industries Pvt. Ltd. Public Address Unit"
                 className="object-cover w-full h-full  mix-blend-multiply opacity-90 transition-transform duration-500 group-hover:scale-[1.01]"
               />
               <span className="absolute bottom-4 left-4 bg-white/90 backdrop-blur-sm text-[#0da89e] text-[10px] font-mono tracking-widest uppercase border border-[#e5e0d3] px-3 py-1.5 rounded-md">
@@ -213,7 +213,7 @@ export default function PublicAddressPage() {
 
           <div className="prose max-w-none mb-16">
             <p className="text-gray-600 text-base sm:text-lg leading-relaxed">
-              Vardaan Industries' railway-grade Public Address (PA) System delivers robust acoustic performance under harsh operational environments. The architecture separates critical audio amplification from commercial systems, ensuring continuous operations during power fluctuations or localized equipment faults. It functions as a complete backbone for automated triggering via GPS/Odometer link-ups, manual emergency line access for train crews, and bi-directional passenger safety intercoms.
+              Vardaan Electronics Industries Pvt. Ltd.'s railway-grade Public Address (PA) System delivers robust acoustic performance under harsh operational environments. The architecture separates critical audio amplification from commercial systems, ensuring continuous operations during power fluctuations or localized equipment faults. It functions as a complete backbone for automated triggering via GPS/Odometer link-ups, manual emergency line access for train crews, and bi-directional passenger safety intercoms.
             </p>
           </div>
 

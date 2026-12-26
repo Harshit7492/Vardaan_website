@@ -104,7 +104,7 @@ const CUSTOMERS = [
     shortName: "RCF",
     image: "/resources/Customers/Rail_coach_factory.png",
     location: "Kapurthala, Punjab",
-    desc: "Premier coach manufacturing unit deploying Vardaan PA & PIS systems across new-generation passenger coaches.",
+    desc: "Premier coach manufacturing unit deploying Vardaan Electronics Industries Pvt. Ltd. PA & PIS systems across new-generation passenger coaches.",
     founded: "1986",
     specialty: "Passenger Coach Systems",
     tag: "PA · PIS",
@@ -126,7 +126,7 @@ const CUSTOMERS = [
     shortName: "IR",
     image: "/resources/Customers/Indian_railways.png",
     location: "National Network",
-    desc: "National carrier deploying Vardaan CCTV, PA and PIS solutions across rolling stock and stations nationwide.",
+    desc: "National carrier deploying Vardaan Electronics Industries Pvt. Ltd. CCTV, PA and PIS solutions across rolling stock and stations nationwide.",
     founded: "1853",
     specialty: "Nationwide Transit Network",
     tag: "CCTV · PA · PIS",
@@ -435,7 +435,7 @@ export default function CustomersSection() {
 
           {/* Balanced B2B Narrative Copy */}
           <p className="text-sm sm:text-base md:text-lg text-gray-500 leading-relaxed font-medium max-w-2xl">
-            Vardaan Industries collaborates directly with India’s elite railway manufacturing units and regional networks, engineering high-integrity communications infrastructure for critical transport systems.
+              Vardaan Electronics Industries Pvt. Ltd. collaborates directly with India’s elite railway manufacturing units and regional networks, engineering high-integrity communications infrastructure for critical transport systems.
           </p>
 
         </div>
@@ -452,7 +452,7 @@ export default function CustomersSection() {
             <div className="w-20 h-1 bg-[#0da89e] mx-auto rounded-full"></div>
           </div>
           <p className="text-gray-600 text-lg leading-relaxed text-center  mx-auto">
-            At <span className="font-semibold text-[#212261]">Vardaan Industries Pvt. Ltd.</span>, we take immense pride in our 
+            At <span className="font-semibold text-[#212261]">Vardaan Electronics Industries Pvt. Ltd.</span>, we take immense pride in our 
             enduring partnerships with the premier production units of Indian Railways. Our 
             advanced systems are actively deployed across hundreds of passenger trains, 
             suburban networks, and railway stations nationwide — ensuring clear communication, 
@@ -494,7 +494,7 @@ export default function CustomersSection() {
         <div className={`relative ${blueprintInView ? "blueprint-reveal" : "opacity-0"}`}>
           <img
             src="/customer.jpg"
-            alt="High-Speed Intercity Carriage Technical Blueprint — Vardaan Systems Integration"
+            alt="High-Speed Intercity Carriage Technical Blueprint — Vardaan Electronics Industries Pvt. Ltd. Systems Integration"
             className="w-full h-auto object-contain select-none"
             draggable={false}
           />
@@ -691,7 +691,7 @@ export default function CustomersSection() {
           <div className={`transition-all duration-700 ${trustInView ? "opacity-100 translate-x-0" : "opacity-0 -translate-x-8"}`}>
             <div className="flex items-center gap-3 mb-4">
               <div className="h-px w-8 bg-[#00b0b9]" />
-              <span className="text-[#00b0b9] font-bold tracking-[0.14em] uppercase" style={{ fontSize: 11 }}>Why Vardaan</span>
+              <span className="text-[#00b0b9] font-bold tracking-[0.14em] uppercase" style={{ fontSize: 11 }}>Why Vardaan Electronics Industries Pvt. Ltd.</span>
             </div>
             <h3 className="text-[#0f2a4e] leading-tight tracking-tight mb-5" style={{ fontSize: "clamp(24px, 3vw, 36px)", fontWeight: 900 }}>
               Built for India's<br /><span className="text-[#00b0b9]">Railway Demands</span>
@@ -751,7 +751,7 @@ export default function CustomersSection() {
                 Transforming Indian Railways
               </h2>
               <p className="text-sm sm:text-base text-gray-600 leading-relaxed mb-6 sm:mb-8">
-                With decades of expertise in railway electronics, Vardaan has been at
+                With decades of expertise in railway electronics, Vardaan Electronics Industries Pvt. Ltd. has been at
                 the forefront of India's railway modernization journey. Our
                 comprehensive range of products—from Passenger Information Systems to
                 advanced CCTV surveillance—are engineered to meet the rigorous demands

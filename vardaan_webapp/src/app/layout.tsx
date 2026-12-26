@@ -20,7 +20,7 @@ const ibmPlexSans = IBM_Plex_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Vardaan Electronics - Railway Electronics Systems",
+  title: "Vardaan Electronics Industries Pvt. Ltd. - Railway Electronics Systems",
   description: "ISO 9001 certified manufacturer of IPIS, PA, PIS, Infotainment and CCTV solutions for Rolling Stock.",
   icons: {
     icon: "/favicon.ico",

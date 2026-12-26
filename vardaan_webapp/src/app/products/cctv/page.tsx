@@ -785,7 +785,7 @@ export default function CctvPage() {
               <div className="flex justify-start">
                 <span className="inline-flex items-center gap-2 px-3.5 py-1.5 bg-[#faf9f6] border border-[#e5e0d3] rounded-md text-[10px] font-bold tracking-widest uppercase text-gray-500">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#0da89e]" />
-                  Vardaan Industries • Surveillance & Monitoring
+                  Vardaan Electronics Industries Pvt. Ltd. • Surveillance & Monitoring
                 </span>
               </div>
               
@@ -833,7 +833,7 @@ export default function CctvPage() {
             </div>
             <div className="lg:col-span-8 pt-2 lg:pt-4 lg:border-t lg:border-[#e5e0d3]">
               <p className="text-gray-500 text-sm sm:text-base 2xl:text-lg font-medium leading-relaxed">
-                Vardaan Industries' rolling stock CCTV ecosystem guarantees complete perimeter control and live analytical telemetry. Engineered explicitly to operate reliably under extreme physical turbulence and high power-fluctuations, our modular layout feeds localized optics data back to robust, shock-isolated NVR sub-stations.
+                  Vardaan Electronics Industries Pvt. Ltd.'s rolling stock CCTV ecosystem guarantees complete perimeter control and live analytical telemetry. Engineered explicitly to operate reliably under extreme physical turbulence and high power-fluctuations, our modular layout feeds localized optics data back to robust, shock-isolated NVR sub-stations.
               </p>
             </div>
           </div>

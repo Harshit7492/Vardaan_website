@@ -741,7 +741,7 @@ export default function PassengerInformationSystemPage() {
             <div className="flex justify-start mb-6 sm:mb-8">
               <span className="inline-flex items-center gap-2 px-3.5 py-1.5 bg-[#faf9f6] border border-[#e5e0d3] rounded-md text-[10px] font-bold tracking-widest uppercase text-gray-500">
                 <span className="w-1.5 h-1.5 rounded-full bg-[#00b0b9]" />
-                Vardaan Industries
+                Vardaan Electronics Industries Pvt. Ltd.
               </span>
             </div>
             
@@ -775,7 +775,7 @@ export default function PassengerInformationSystemPage() {
             {/* Right Copy Column */}
             <div className="lg:col-span-8 pt-2 lg:pt-4 lg:border-t lg:border-[#e5e0d3] text-left">
               <p className="text-gray-500 text-sm sm:text-base 2xl:text-lg font-medium leading-relaxed">
-                Vardaan Industries builds industrial, high-visibility Passenger Information Systems configured explicitly for modern transit ecosystems. Using premium components resistant to intense mechanical vibration, combined with custom dynamic photo-sensors, our physical modules operate fluidly through extreme thermal variances and volatile background illumination levels.
+                Vardaan Electronics Industries Pvt. Ltd. builds industrial, high-visibility Passenger Information Systems configured explicitly for modern transit ecosystems. Using premium components resistant to intense mechanical vibration, combined with custom dynamic photo-sensors, our physical modules operate fluidly through extreme thermal variances and volatile background illumination levels.
               </p>
             </div>
 

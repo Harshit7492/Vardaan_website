@@ -119,7 +119,7 @@ export default function EmergencyCommunicationSystem() {
               <div className="flex justify-start">
                 <span className="inline-flex items-center gap-2 px-3.5 py-1.5 bg-[#faf9f6] border border-[#e5e0d3] rounded-md text-[10px] font-bold tracking-widest uppercase text-gray-500">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#e63946]" />
-                  Vardaan Industries • Emergency Communication
+                  Vardaan Electronics Industries Pvt. Ltd. • Emergency Communication
                 </span>
               </div>
               
@@ -166,7 +166,7 @@ export default function EmergencyCommunicationSystem() {
             </div>
             <div className="lg:col-span-8 pt-2 lg:pt-4 lg:border-t lg:border-[#e5e0d3]">
               <p className="text-gray-500 text-sm sm:text-base 2xl:text-lg font-medium leading-relaxed">
-                Vardaan Industries' Emergency Talk Back System provides a comprehensive, fail-safe communication network across trains and stations. With dedicated Master Units for drivers and guards plus specialized Women Safety Emergency Talk Back Units, the system ensures every emergency call reaches the right responder instantly.
+                Vardaan Electronics Industries Pvt. Ltd.'s Emergency Talk Back System provides a comprehensive, fail-safe communication network across trains and stations. With dedicated Master Units for drivers and guards plus specialized Women Safety Emergency Talk Back Units, the system ensures every emergency call reaches the right responder instantly.
               </p>
             </div>
           </div>
